@@ -31,6 +31,7 @@ from simulator.engine import (
     MODEL_LABELS, MODEL_COLORS, screen_early_observations, fit_models,
     calculate_forecast, scenario_sensitivity, evidence_passport,
     historical_replay_profile, eligible_replay_profiles, replay_metrics,
+    compare_model_threshold_with_observed_bracket,
 )
 
 ROOT = Path(__file__).resolve().parent
@@ -288,6 +289,13 @@ with studio:
                     st.warning(labels.get(status,status))
                 st.write(passport["reason"])
                 st.write("**Observed evidence:** "+passport["observed"]["description"])
+                comparison=compare_model_threshold_with_observed_bracket(
+                    passport["observed"],passport.get("estimated_threshold_h"))
+                passport["model_observation_comparison"]=comparison
+                if comparison["status"]=="outside_bracket":
+                    st.warning("Model–observation disagreement: "+comparison["message"])
+                elif comparison["status"]=="inside_bracket":
+                    st.caption("Model–observation check: "+comparison["message"])
                 if status=="threshold_observed_bracketed":
                     st.caption("A sampled value exactly equal to the threshold is still treated as bracketed by the previous and current observation times for a continuous latent release curve.")
                 if passport["inner_cv_rmse_pp"] is not None:
@@ -332,9 +340,13 @@ with studio:
                 if withheld is not None and len(withheld)>0:
                     st.subheader("Retrospective replay — withheld observations")
                     replay=replay_metrics(fits,withheld)
-                    st.dataframe(replay[["model_name","future_rmse_pp","future_mae_pp","n_future"]].round(3),
-                                 hide_index=True,use_container_width=True)
-                    st.caption("The withheld values are displayed and scored only after early-data fitting and evidence issuance. These are illustration-specific errors, not independent external validation.")
+                    replay_table=replay[["model_name","future_rmse_pp","future_mae_pp","n_future"]].copy()
+                    replay_table.columns=["Model","Withheld RMSE (pp)","Withheld MAE (pp)",
+                                          "Withheld measurements"]
+                    st.dataframe(replay_table.round(3),hide_index=True,use_container_width=True)
+                    if len(withheld)==1:
+                        st.warning("Only one valid withheld measurement is available. RMSE and MAE both equal the absolute error at that one point; this cannot establish general forecast reliability.")
+                    st.caption("Withheld observations are scored after fitting and Evidence Passport issuance. These are profile-specific retrospective errors, not independent external validation.")
 
                 with st.expander("Historical-error envelope (optional research diagnostic)", expanded=False):
                     st.caption("Descriptive historical study-group error, not a guaranteed prediction interval.")

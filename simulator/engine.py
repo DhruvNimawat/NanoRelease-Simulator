@@ -166,6 +166,32 @@ def observed_threshold_status(early: pd.DataFrame, threshold_pct: float, monoton
             "sampled_exact":bool(ev.get("sampled_exact",False)),
             "description":label}
 
+def compare_model_threshold_with_observed_bracket(observed: dict, model_time_h: float | None) -> dict:
+    """Descriptive consistency check; NOT a calibrated reliability test.
+
+    A monotone observed crossing can be bracketed by adjacent sample times.
+    This compares the model-derived crossing with that sampling bracket, not
+    with a known exact crossing time. Censored cases are not scored this way.
+    """
+    result={"status":"not_comparable", "distance_to_bracket_h":None,
+            "message":"No observed interval bracket is available for this comparison."}
+    if not isinstance(observed,dict) or observed.get("status")!="interval":
+        return result
+    try:
+        low=float(observed["lower_h"])
+        high=float(observed["upper_h"])
+        estimated=float(model_time_h)
+    except (TypeError,ValueError,KeyError):
+        return result
+    if not all(np.isfinite(x) for x in (low,high,estimated)) or low>high:
+        return result
+    if low<=estimated<=high:
+        return {"status":"inside_bracket", "distance_to_bracket_h":0.0,
+                "message":f"Model crossing at {estimated:.2f} h falls inside the sampled [{low:.3g}, {high:.3g}] h bracket; this is not proof of predictive accuracy."}
+    distance=low-estimated if estimated<low else estimated-high
+    return {"status":"outside_bracket", "distance_to_bracket_h":float(distance),
+            "message":f"Model crossing at {estimated:.2f} h falls outside the sampled [{low:.3g}, {high:.3g}] h bracket. The fitted model does not reproduce the observed threshold interval."}
+
 def evidence_passport(early: pd.DataFrame, fits: pd.DataFrame, primary: str,
                       threshold_pct: float, end_h: float, monotone: bool) -> dict:
     """Transparent, unvalidated early-evidence issuance heuristic.
