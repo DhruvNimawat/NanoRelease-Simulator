@@ -1,0 +1,31 @@
+name: PRJ1 fixed-K8 evidence audit
+
+on:
+  push:
+    branches:
+      - analysis/fixed-k8-results-20261202
+
+permissions:
+  contents: read
+
+jobs:
+  fixed-k8-evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Run fixed K8 archive audit
+        run: python scripts/build_prj1_validation.py --k 8 --output-dir outputs/prj1_k8
+      - name: Upload research evidence files
+        uses: actions/upload-artifact@v4
+        with:
+          name: nanorelease-prj1-fixed-k8-evidence
+          path: outputs/prj1_k8/
+          if-no-files-found: error
