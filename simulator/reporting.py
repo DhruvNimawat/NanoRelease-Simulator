@@ -73,6 +73,8 @@ def offline_html_report(payload: dict, early: pd.DataFrame,
     heads="".join("<th>"+html.escape(str(h))+"</th>" for h in table.columns)
     decision=html.escape(str(payload["evidence_passport"].get("decision","unknown")))
     reason=html.escape(str(payload["evidence_passport"].get("reason","")))
+    comp=payload["evidence_passport"].get("model_observation_comparison",{})
+    comp_note=html.escape(str(comp.get("message",""))) if comp.get("status") in ("inside_bracket","outside_bracket") else "Not applicable: no observed threshold bracket."
     note=html.escape(str(payload.get("source_note","")))
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -85,6 +87,7 @@ th{{background:#eaf1f3}}.notice{{padding:13px;background:#f1f4f6;border-radius:8
 <p class="notice"><b>Academic use only.</b> Forecasts are conditional model extrapolations. No clinical or physical formulation recommendation.</p>
 {chart}<h2>Fitted models</h2><table><thead><tr>{heads}</tr></thead><tbody>{rows}</tbody></table>
 <h2>Evidence Passport</h2><p><strong>{decision}</strong>: {reason}</p>
+<p><b>Model–observation threshold comparison:</b> {comp_note}</p>
 <p><small>Threshold evidence, source quality and uncertainty must be interpreted separately.
 The three models all assume eventual 100% release. Historical bands, if reported, are exploratory.</small></p>
 <h2>Method record (JSON)</h2><pre style="white-space:pre-wrap;overflow-wrap:anywhere;background:#f7f9fa;padding:15px">{html.escape(to_json(payload))}</pre>
