@@ -349,7 +349,8 @@ with studio:
                             st.caption(f"Descriptive source-DOI group-max error half-width: ±{measured_margin:.1f} pp "
                                 f"from {cal['source_groups']} other C study groups. "
                                 "This is NOT a guaranteed interval or validated threshold decision.")
-                            with st.expander("Show historical error envelope around the selected forecast"):
+                            with st.container():
+                                st.markdown("**Historical error envelope around the selected forecast**")
                                 interval_f=go.Figure()
                                 ymodel=forecast_df[selected+"_pct"].to_numpy(float)
                                 interval_f.add_trace(go.Scatter(x=forecast_df.time_h,
