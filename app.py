@@ -337,47 +337,46 @@ with studio:
                     st.caption("The withheld values are displayed and scored only after early-data fitting and evidence issuance. These are illustration-specific errors, not independent external validation.")
 
                 with st.expander("Historical-error envelope (optional research diagnostic)", expanded=False):
-                    st.caption("Shown only after a fixed-prefix audit; descriptive, not a guaranteed prediction interval.")
-                st.subheader("Historical-error envelope (optional research diagnostic)")
-                conservative_passport=None
-                if "nr_v3_scores" in st.session_state and len(st.session_state["nr_v3_scores"]):
-                    excluded_group=paper_key(source) if history_pid else None
-                    cal=calibration_margin_for_target(
-                        st.session_state["nr_v3_scores"],selected,.80,
-                        excluded_group=excluded_group)
-                    if cal.get("available",False):
-                        measured_margin=cal["margin_pp"]
-                        st.caption(f"Descriptive source-DOI group-max error half-width: ±{measured_margin:.1f} pp "
-                            f"from {cal['source_groups']} other C study groups. "
-                            "This is NOT a guaranteed interval or validated threshold decision.")
-                        with st.expander("Show historical error envelope around the selected forecast"):
-                            interval_f=go.Figure()
-                            ymodel=forecast_df[selected+"_pct"].to_numpy(float)
-                            interval_f.add_trace(go.Scatter(x=forecast_df.time_h,
-                                y=np.maximum(0,ymodel-measured_margin),mode="lines",
-                                line=dict(width=0),showlegend=False))
-                            interval_f.add_trace(go.Scatter(x=forecast_df.time_h,
-                                y=np.minimum(100,ymodel+measured_margin),mode="lines",
-                                fill="tonexty",fillcolor="rgba(8,122,114,.2)",
-                                line=dict(width=0),name="Descriptive source-error envelope"))
-                            interval_f.add_trace(go.Scatter(x=forecast_df.time_h,
-                                y=ymodel,name=MODEL_LABELS[selected],line=dict(color="#087A72")))
-                            interval_f.add_trace(go.Scatter(x=early.time_h,
-                                y=early.release_percent,mode="markers",name="Early data",
-                                marker=dict(color="#152C43")))
-                            interval_f.update_layout(height=335,xaxis_title="Time (h)",
-                                yaxis_title="Release (%)",yaxis=dict(range=[0,105]))
-                            st.plotly_chart(interval_f,use_container_width=True)
-                        conservative_passport=evidence_with_error_envelope(
-                            early,fits,selected,threshold,end_h,measured_margin)
-                        st.write("**Exploratory envelope-based threshold status:**",
-                            conservative_passport["decision"].replace("_"," ").capitalize())
-                        st.caption(conservative_passport["reason"])
+                    st.caption("Descriptive historical study-group error, not a guaranteed prediction interval.")
+                    conservative_passport=None
+                    if "nr_v3_scores" in st.session_state and len(st.session_state["nr_v3_scores"]):
+                        excluded_group=paper_key(source) if history_pid else None
+                        cal=calibration_margin_for_target(
+                            st.session_state["nr_v3_scores"],selected,.80,
+                            excluded_group=excluded_group)
+                        if cal.get("available",False):
+                            measured_margin=cal["margin_pp"]
+                            st.caption(f"Descriptive source-DOI group-max error half-width: ±{measured_margin:.1f} pp "
+                                f"from {cal['source_groups']} other C study groups. "
+                                "This is NOT a guaranteed interval or validated threshold decision.")
+                            with st.expander("Show historical error envelope around the selected forecast"):
+                                interval_f=go.Figure()
+                                ymodel=forecast_df[selected+"_pct"].to_numpy(float)
+                                interval_f.add_trace(go.Scatter(x=forecast_df.time_h,
+                                    y=np.maximum(0,ymodel-measured_margin),mode="lines",
+                                    line=dict(width=0),showlegend=False))
+                                interval_f.add_trace(go.Scatter(x=forecast_df.time_h,
+                                    y=np.minimum(100,ymodel+measured_margin),mode="lines",
+                                    fill="tonexty",fillcolor="rgba(8,122,114,.2)",
+                                    line=dict(width=0),name="Descriptive source-error envelope"))
+                                interval_f.add_trace(go.Scatter(x=forecast_df.time_h,
+                                    y=ymodel,name=MODEL_LABELS[selected],line=dict(color="#087A72")))
+                                interval_f.add_trace(go.Scatter(x=early.time_h,
+                                    y=early.release_percent,mode="markers",name="Early data",
+                                    marker=dict(color="#152C43")))
+                                interval_f.update_layout(height=335,xaxis_title="Time (h)",
+                                    yaxis_title="Release (%)",yaxis=dict(range=[0,105]))
+                                st.plotly_chart(interval_f,use_container_width=True)
+                            conservative_passport=evidence_with_error_envelope(
+                                early,fits,selected,threshold,end_h,measured_margin)
+                            st.write("**Exploratory envelope-based threshold status:**",
+                                conservative_passport["decision"].replace("_"," ").capitalize())
+                            st.caption(conservative_passport["reason"])
+                        else:
+                            st.warning("Not enough C source studies for a margin: "+cal["reason"])
                     else:
-                        st.warning("Not enough C source studies for a margin: "+cal["reason"])
-                else:
-                    st.info("Run the **Fixed-prefix research audit** tab to enable a "
-                            "source-DOI-based descriptive error envelope. No margin is used by default.")
+                        st.info("Run the **Fixed-prefix research audit** tab to enable a "
+                                "source-DOI-based descriptive error envelope. No margin is used by default.")
 
                 st.subheader("Export reproducible outputs")
                 runmeta={"input_mode":input_mode,"historical_profile_id":history_pid,
