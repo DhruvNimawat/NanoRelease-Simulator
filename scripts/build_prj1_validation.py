@@ -10,6 +10,13 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
+import sys
+
+# Keep repository modules importable with `python scripts/build_prj1_validation.py`.
+ROOT=Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0,str(ROOT))
+
 import numpy as np
 import pandas as pd
 from simulator.fixed_prefix import (
