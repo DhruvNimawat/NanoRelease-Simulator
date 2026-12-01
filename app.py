@@ -132,7 +132,9 @@ top4.metric("Profiles without quality flags",f"{int((~meta.any_flag.astype(bool)
 
 st.sidebar.markdown("## NanoReleaseLab")
 st.sidebar.caption("TRACE-3 V3 | Research simulator")
-st.sidebar.info("The equations assume eventual 100% release. Predictive credibility depends on sampling, source quality and formulation assumptions.")
+st.sidebar.caption("Academic research prototype · Models assume eventual 100% release.")
+with st.sidebar.expander("Scientific assumptions and scope"):
+    st.write("Predictive credibility depends on sampling, source quality and formulation assumptions. No clinical or dosing use.")
 st.sidebar.markdown("**What is implemented**")
 st.sidebar.markdown("✅ Three release equations  \n✅ Early-prefix fitting  \n✅ Historical replay  \n✅ Threshold evidence  \n✅ Model diagnostics  \n✅ Fixed-prefix research validation  \n✅ DOI-held-out calibration  \n✅ HTML/CSV/JSON exports")
 st.sidebar.markdown("**What remains research-stage**")
@@ -178,9 +180,10 @@ with studio:
                    f"Excluded later rows (scoring only): {n_excluded}")
         if withheld.empty:
             st.info("This source profile has no quality-valid later measurements to score. You can still inspect an early-only mathematical forecast.")
-        st.warning("Historical replay remains retrospective and source-derived. The first K timepoints "
-                   "determine model fitting and Evidence Passport issuance; later source rows appear "
-                   "only as withheld evaluation markers. No independent-study validation is implied.")
+        with st.expander("Replay scope and limitations", expanded=False):
+            st.warning("Historical replay remains retrospective and source-derived. The first K timepoints "
+                       "determine model fitting and Evidence Passport issuance; later source rows appear "
+                       "only as withheld evaluation markers. No independent-study validation is implied.")
     else:
         st.markdown("Your CSV must include `time_h` and `release_percent`; release values must be in **percent (0–100)**.")
         sample=pd.DataFrame({
@@ -210,8 +213,11 @@ with studio:
                 st.error(message)
         else:
             early=checked.clean
-            for warning in checked.cautions:
-                st.warning(warning)
+            if checked.cautions:
+                st.caption(f"Data screening: {len(checked.cautions)} caution(s); review before interpreting the forecast.")
+                with st.expander("Data-screening cautions", expanded=False):
+                    for warning in checked.cautions:
+                        st.warning(warning)
             fits=fit_models(early)
             if not (fits.status=="success").all():
                 st.error("At least one mathematical fit failed; review data quality and the fit diagnostics.")
@@ -261,6 +267,35 @@ with studio:
                 selected_thresh=float(chosen.t50_h) if threshold==50 else float(threshold_time(selected,chosen.parameters,threshold/100))
                 m3.metric(f"Model-based t{threshold}",f"{fmt(selected_thresh)} h",
                           help="Calculated from fitted idealised equation; not an observed crossing.")
+                st.caption("Model-based crossing is computed from the fitted equation, not measured directly. "
+                           "The Evidence Passport below reports the separate observation-based threshold evidence.")
+
+                st.subheader("Evidence Passport")
+                passport=evidence_passport(early,fits,selected,threshold,end_h,checked.monotone)
+                labels={
+                    "threshold_observed_bracketed":"Observed threshold: bracketed",
+                    "threshold_left_censored":"Threshold already reached before first measurement",
+                    "outside_forecast_window":"Outside selected forecast window",
+                    "exploratory_future_estimate":"Conditional exploratory future estimate",
+                    "insufficient_evidence":"Insufficient evidence — abstain",
+                }
+                status=passport["decision"]
+                if status in ("threshold_observed_bracketed","threshold_left_censored"):
+                    st.success(labels[status])
+                elif status=="exploratory_future_estimate":
+                    st.info(labels[status]+" (not a reliability guarantee)")
+                else:
+                    st.warning(labels.get(status,status))
+                st.write(passport["reason"])
+                st.write("**Observed evidence:** "+passport["observed"]["description"])
+                if status=="threshold_observed_bracketed":
+                    st.caption("A sampled value exactly equal to the threshold is still treated as bracketed by the previous and current observation times for a continuous latent release curve.")
+                if passport["inner_cv_rmse_pp"] is not None:
+                    st.caption(f"Within-prefix two-point diagnostic RMSE: {passport['inner_cv_rmse_pp']:.2f} percentage points. This is not a calibrated future-error estimate.")
+                with st.expander("What are the Evidence Passport rules?"):
+                    st.write(passport["heuristic"])
+                    st.write("This app does not use the M18 study-calibrated research procedure. It does not issue statistically guaranteed confidence or prediction intervals.")
+
                 st.subheader("Fit diagnostics and parameter estimates")
                 table=fits[["model_name","train_rmse_pp","train_mae_pp",
                             "inner_cv_rmse_pp","train_r2","t20_h","t50_h","t80_h"]].copy()
@@ -294,31 +329,6 @@ with studio:
                     st.plotly_chart(residual_plot,use_container_width=True)
                     st.caption("All residuals are calculated on the data used for fitting. They are not future-prediction errors.")
 
-                st.subheader("Evidence Passport")
-                passport=evidence_passport(early,fits,selected,threshold,end_h,checked.monotone)
-                labels={
-                    "threshold_observed_bracketed":"Observed threshold: bracketed",
-                    "threshold_left_censored":"Threshold already reached before first measurement",
-                    "outside_forecast_window":"Outside selected forecast window",
-                    "exploratory_future_estimate":"Conditional exploratory future estimate",
-                    "insufficient_evidence":"Insufficient evidence — abstain",
-                }
-                status=passport["decision"]
-                if status in ("threshold_observed_bracketed","threshold_left_censored"):
-                    st.success(labels[status])
-                elif status=="exploratory_future_estimate":
-                    st.info(labels[status]+" (not a reliability guarantee)")
-                else:
-                    st.warning(labels.get(status,status))
-                st.write(passport["reason"])
-                st.write("**Observed evidence:** "+passport["observed"]["description"])
-                if status=="threshold_observed_bracketed":
-                    st.caption("A sampled value exactly equal to the threshold is still treated as bracketed by the previous and current observation times for a continuous latent release curve.")
-                if passport["inner_cv_rmse_pp"] is not None:
-                    st.caption(f"Within-prefix two-point diagnostic RMSE: {passport['inner_cv_rmse_pp']:.2f} percentage points. This is not a calibrated future-error estimate.")
-                with st.expander("What are the Evidence Passport rules?"):
-                    st.write(passport["heuristic"])
-                    st.write("This app does not use the M18 study-calibrated research procedure. It does not issue statistically guaranteed confidence or prediction intervals.")
                 if withheld is not None and len(withheld)>0:
                     st.subheader("Retrospective replay — withheld observations")
                     replay=replay_metrics(fits,withheld)
@@ -326,6 +336,8 @@ with studio:
                                  hide_index=True,use_container_width=True)
                     st.caption("The withheld values are displayed and scored only after early-data fitting and evidence issuance. These are illustration-specific errors, not independent external validation.")
 
+                with st.expander("Historical-error envelope (optional research diagnostic)", expanded=False):
+                    st.caption("Shown only after a fixed-prefix audit; descriptive, not a guaranteed prediction interval.")
                 st.subheader("Historical-error envelope (optional research diagnostic)")
                 conservative_passport=None
                 if "nr_v3_scores" in st.session_state and len(st.session_state["nr_v3_scores"]):
