@@ -1,0 +1,109 @@
+Starting 2 import sys, subprocess, importlib.util
+Optional libraries unavailable in this environment: ipywidgets>=8,<9
+Colab: False | Python: 3.13.5
+Passed 2 in 0.0 seconds
+Starting 4 import pandas as pd
+Verified: 372 profiles and 4884 research-derived observation rows
+Cohorts: {'C': 272, 'B': 60, 'A': 40}
+Passed 4 in 0.04 seconds
+Starting 7 %%writefile simulator/__init__.py
+Passed 7 in 0.0 seconds
+Starting 9 %%writefile simulator/trace3_core.py
+Passed 9 in 0.0 seconds
+Starting 11 %%writefile simulator/engine.py
+Passed 11 in 0.0 seconds
+Starting 13 %%writefile simulator/evaluation.py
+Passed 13 in 0.0 seconds
+Starting 15 %%writefile simulator/fixed_prefix.py
+Passed 15 in 0.0 seconds
+Starting 17 %%writefile simulator/reporting.py
+Passed 17 in 0.0 seconds
+Starting 19 %%writefile app.py
+Passed 19 in 0.0 seconds
+Starting 21 %%writefile scripts/reproduce_v3.py
+Passed 21 in 0.0 seconds
+Starting 23 import numpy as np
+Selected source profile: A_1
+Early-only model choice: weibull — minimum_early_cv_rmse
+               model_name  train_rmse_pp  inner_cv_rmse_pp  t50_h
+              First-order         16.483            24.068  6.090
+                  Weibull          7.503            18.357  6.317
+Ideal spherical diffusion         12.747            23.079  6.841
+Colab cell 23:26: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+Evidence Passport: threshold_observed_bracketed
+Reason: Early observations already bracket the crossing; this is not a new future threshold forecast.
+Passed 23 in 0.66 seconds
+Starting 25 from simulator.fixed_prefix import (run_fixed_prefix_audit,l
+All source profiles: 372
+Eligible from first 8 only: 126
+Future-scored profiles: 89
+
+Mean future errors:
+             count    mean  median
+model                             
+first_order     89  12.072   9.735
+sphere          89  13.657  13.437
+weibull         89   6.087   4.895
+
+DOI-held-out C study calibration (internal only):
+      model  held_out_groups  coverage  mean_half_width_pp  median_half_width_pp  groups_calibrating  nominal_coverage
+first_order               14     0.857              42.567                43.348                  13               0.8
+     sphere               14     0.857              30.952                31.005                  13               0.8
+    weibull               14     0.857              22.910                23.275                  13               0.8
+
+Risk–coverage table:
+ fraction_accepted  n_issued  rmse_pp  mae_pp         selection_signal
+              0.25        22    4.675   4.143 within_prefix_cv_rmse_pp
+              0.50        44    4.552   4.110 within_prefix_cv_rmse_pp
+              0.75        66    4.790   4.305 within_prefix_cv_rmse_pp
+              1.00        89    5.967   5.442 within_prefix_cv_rmse_pp
+Passed 25 in 3.41 seconds
+Starting 27 import subprocess,sys
+{
+  "results": "/mnt/data/NanoRelease_Simulator_V3/results",
+  "profiles": 372,
+  "observations": 4884,
+  "eligible": 126,
+  "scorable": 89,
+  "figures": 7
+}
+
+Chart: 01_prefix_eligibility_and_scoreability.png
+Chart: 02_future_rmse_three_models.png
+Chart: 03_early_cv_selective_risk.png
+Chart: 04_doi_holdout_group_coverage.png
+Chart: 05_doi_heldout_mean_halfwidth.png
+Chart: 06_actual_research_curve_and_forecast.png
+Chart: 07_observed_threshold_prefix_status.png
+Research results: /mnt/data/NanoRelease_Simulator_V3/results/RESEARCH_RESULTS_V3.md
+Offline HTML report: /mnt/data/NanoRelease_Simulator_V3/results/DEMO_ACTUAL_RESEARCH_PROFILE.html
+Passed 27 in 6.74 seconds
+Starting 29 try:
+ipywidgets not available; a standard graph is shown below.
+Colab cell 29:27: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+Model: Weibull
+Equation-derived threshold time (hours): 6.317
+Evidence Passport: threshold_observed_bracketed | Early observations already bracket the crossing; this is not a new future threshold forecast.
+Passed 29 in 0.05 seconds
+Starting 31 boot=doi_cluster_bootstrap_choice_minus_weibull(scores,n_boo
+Mean paired early-choice minus Weibull RMSE (pp): -0.109
+95% C-DOI bootstrap interval (pp): -0.605 to 0.479
+Conclusion: No statistically clear advantage
+Passed 31 in 0.02 seconds
+Starting 34 %%writefile tests/test_simulator.py
+Passed 34 in 0.0 seconds
+Starting 36 %%writefile tests/test_evaluation.py
+Passed 36 in 0.0 seconds
+Starting 38 %%writefile tests/test_fixed_prefix.py
+Passed 38 in 0.0 seconds
+Starting 39 # Always perform key numerical and provenance checks directl
+Fast verification: data, first-order/Weibull nesting, and three-model scoring PASSED
+Passed 39 in 0.0 seconds
+Starting 42 from pathlib import Path
+results/metrics.json — 4.2 KiB
+results/RESEARCH_RESULTS_V3.md — 4.4 KiB
+results/DEMO_ACTUAL_RESEARCH_PROFILE.html — 4761.8 KiB
+results/fixed_prefix_scores.csv — 47.9 KiB
+You can download each output from the left Colab Files pane.
+Passed 42 in 0.0 seconds
+VISIBLE NOTEBOOK ALL CODE CELLS PASSED

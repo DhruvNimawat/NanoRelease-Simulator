@@ -1,0 +1,373 @@
+global_profile_id,cohort,profile_id,source_study_ref,study_doi,carrier_class,particle_size_nm,release_medium,test_duration_h,source_filename,extraction_method,n_observations,first_time_h,last_time_h,any_flag
+A_10,A,10,[105],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),5,1.0,24.0,False
+A_11,A,11,[105],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),5,1.0,24.0,False
+A_12,A,12,[106],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),10,0.5,168.0,False
+A_13,A,13,[107],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),11,4.0,360.0,False
+A_14,A,14,[108],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),8,2.5,240.0,False
+A_15,A,15,[108],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),8,2.5,240.0,False
+A_16,A,16,[108],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),8,2.5,240.0,False
+A_17,A,17,[108],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),8,2.5,240.0,False
+A_18,A,18,[109],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),6,0.5,3.0,False
+A_19,A,19,[109],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),7,0.5,3.0,False
+A_1,A,1,[100],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),9,1.0,168.0,False
+A_20,A,20,[110],10.36468/pharmaceutical-sciences.688,PLGA nanoparticle,308.37,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),14,0.5,24.0,False
+A_21,A,21,[110],10.36468/pharmaceutical-sciences.688,PLGA nanoparticle,345.5,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),14,0.5,24.0,False
+A_22,A,22,[110],10.36468/pharmaceutical-sciences.688,PLGA nanoparticle,264.67,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),14,0.5,24.0,False
+A_23,A,23,[110],10.36468/pharmaceutical-sciences.688,PLGA nanoparticle,212.1,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),14,0.5,24.0,False
+A_24,A,24,[110],10.36468/pharmaceutical-sciences.688,PLGA nanoparticle,351.97,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),14,0.5,24.0,False
+A_25,A,25,[110],10.36468/pharmaceutical-sciences.688,PLGA nanoparticle,196.4,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),14,0.5,24.0,False
+A_26,A,26,[111],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),9,2.0,144.0,False
+A_27,A,27,[47],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),6,2.0,72.0,False
+A_28,A,28,[47],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),6,2.0,72.0,False
+A_29,A,29,[47],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),6,2.0,72.0,False
+A_2,A,2,[100],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),9,1.0,168.0,False
+A_30,A,30,[47],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),6,2.0,72.0,False
+A_31,A,31,[112],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),8,2.0,120.0,False
+A_32,A,32,[112],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),8,2.0,120.0,False
+A_33,A,33,[113],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),6,0.5,4.0,False
+A_34,A,34,[114],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),9,1.0,48.0,False
+A_35,A,35,[115],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),8,1.0,16.0,False
+A_36,A,36,[38],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),6,0.5,8.0,False
+A_37,A,37,[116],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),4,24.0,168.0,False
+A_38,A,38,[46],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),7,0.5,24.0,False
+A_39,A,39,[46],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),7,0.5,24.0,False
+A_3,A,3,[101],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),12,1.0,240.0,False
+A_40,A,40,[46],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),7,0.5,24.0,False
+A_4,A,4,[102],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),5,48.0,504.0,False
+A_5,A,5,[102],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),5,48.0,504.0,False
+A_6,A,6,[103],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),7,0.5,48.0,False
+A_7,A,7,[103],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),7,0.5,48.0,False
+A_8,A,8,[104],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),3,0.5,3.0,False
+A_9,A,9,[104],,PLGA nanoparticle,,,,journal.pone.0264825.s002.docx,Word table cells (original published S2),3,0.5,3.0,False
+B_B001,B,B001,Reference 14,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),6,0.5,48.0,False
+B_B002,B,B002,Reference 15,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),13,6.0,360.0,False
+B_B003,B,B003,Reference 16 (ISTPPLG4),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),6,3.0,30.0,False
+B_B004,B,B004,Reference 16 (ISTPPLG6),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),7,3.0,36.0,False
+B_B005,B,B005,Reference 17,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),8,0.5,24.0,False
+B_B006,B,B006,Reference 18 (PLGA),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),7,2.0,72.0,False
+B_B007,B,B007,Reference 18(PLGA/ocata-arginin),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),7,2.0,72.0,False
+B_B008,B,B008,Reference 19 (PLGA),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),15,6.0,384.0,False
+B_B009,B,B009,Reference 19(PLGA/PEG),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),15,6.0,384.0,True
+B_B010,B,B010,Reference 20,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),10,1.0,144.0,False
+B_B011,B,B011,Reference 21,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),12,0.5,24.0,True
+B_B012,B,B012,Reference 22,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),12,0.5,30.0,False
+B_B013,B,B013,Reference 23,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),7,6.0,168.0,False
+B_B014,B,B014,Reference 24,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),12,0.0833333333333333,24.0,False
+B_B015,B,B015,Reference 25 (carboplatine alone),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),7,4.0,96.0,False
+B_B016,B,B016,Reference 25 (carboplatine coencapsulated with paclitaxel),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),7,4.0,96.0,False
+B_B017,B,B017,Reference 25 (paclitaxel alone),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),6,4.0,72.0,False
+B_B018,B,B018,Reference 25 (paclitaxel coencapsulated with carboplatine),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),6,4.0,72.0,False
+B_B019,B,B019,Reference 26,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),25,1.0,72.0,False
+B_B020,B,B020,Reference 27,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),10,1.0,120.0,False
+B_B021,B,B021,Reference 28,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),16,1.0,144.0,False
+B_B022,B,B022,Reference 29,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),5,6.0,72.0,False
+B_B023,B,B023,Reference 30,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),8,0.5,336.0,False
+B_B024,B,B024,Reference 31,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),8,12.0,168.0,False
+B_B025,B,B025,Reference 32 (clozapine),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),10,24.0,240.0,False
+B_B026,B,B026,Reference 32 (risperidone),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),10,24.0,240.0,False
+B_B027,B,B027,Reference 33,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),18,0.5,240.0,False
+B_B028,B,B028,Reference 34 (PLGA 0.8% w/v),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),11,0.5,96.0,False
+B_B029,B,B029,Reference 34 (PLGA 1.3% w/v),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),11,0.5,96.0,False
+B_B030,B,B030,Reference 34 (PLGA 1.6% w/v),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),11,0.5,96.0,False
+B_B031,B,B031,Reference 35,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),12,4.0,240.0,False
+B_B032,B,B032,Reference 36,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),14,0.5,336.0,False
+B_B033,B,B033,Reference 37 (topotecan coencapsulated with tamoxifen),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),8,0.5,72.0,False
+B_B034,B,B034,Reference 37 (tamoxifen coencapsulated with topotecan),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),8,0.5,72.0,False
+B_B035,B,B035,Reference 38,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),13,2.0,180.0,False
+B_B036,B,B036,Reference 39 (PLGA),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),8,0.5,12.0,False
+B_B037,B,B037,Reference 39 (PLGA/chitosan),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),8,0.5,12.0,False
+B_B038,B,B038,Reference 40,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),8,2.0,72.0,False
+B_B039,B,B039,Reference 41,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),11,1.0,120.0,False
+B_B040,B,B040,Reference 42,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),9,0.5,72.0,False
+B_B041,B,B041,Reference 43,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),12,24.0,288.0,False
+B_B042,B,B042,Reference 44,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),9,12.0,144.0,False
+B_B043,B,B043,Reference 45,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),15,24.0,360.0,False
+B_B044,B,B044,Reference 46,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),11,0.25,12.0,False
+B_B045,B,B045,Reference 47,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),18,24.0,696.0,False
+B_B046,B,B046,Reference 48,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),9,2.0,120.0,False
+B_B047,B,B047,Reference 49,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),7,0.5,12.0,False
+B_B048,B,B048,Reference 50,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),16,4.0,336.0,False
+B_B049,B,B049,Reference 51,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),6,1.0,96.0,False
+B_B050,B,B050,Reference 52 (PLGA),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),8,0.5,12.0,False
+B_B051,B,B051,Reference 52 (PLGA-PEG),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),8,0.5,12.0,False
+B_B052,B,B052,Reference 53,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),12,1.0,168.0,False
+B_B053,B,B053,Reference 54,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),16,0.5,264.0,False
+B_B054,B,B054,Reference 55,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),5,0.5,2.5,False
+B_B055,B,B055,Reference 56,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),7,0.5,24.0,False
+B_B056,B,B056,Reference 57,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),7,8.0,120.0,False
+B_B057,B,B057,Reference 58 (PLGA 50:50),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),12,4.0,168.0,False
+B_B058,B,B058,Reference 58 (PLGA75:25),,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),12,4.0,168.0,False
+B_B059,B,B059,Reference 59,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),6,24.0,504.0,False
+B_B060,B,B060,Reference 60,,PLGA nanoparticle,,,,mmc1.docx,Native Word chart numeric cache c:numCache (not OCR),7,0.5,24.0,False
+C_100,C,100,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,101.0,NH42SO4,48.0,drug_release/100..csv,Digitised author CSV (headerless; originally reported coordinates),11,0.0029592803030293,48.50112452651516,True
+C_101,C,101,PAPER:11,10.1016/j.ejpb.2020.09.008,liposome,100.4,HEPES + CD,24.0,drug_release/101..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0002511830722706,24.049272071456564,True
+C_102,C,102,PAPER:11,10.1016/j.ejpb.2020.09.008,liposome,112.3,HEPES + CD,24.0,drug_release/102..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0003767746084051,24.067985210340705,True
+C_103,C,103,PAPER:11,10.1016/j.ejpb.2020.09.008,liposome,104.5,HEPES + CD,24.0,drug_release/103..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0442082207195895,24.04908368415236,True
+C_104,C,104,PAPER:11,10.1016/j.ejpb.2020.09.008,liposome,,HEPES + CD,24.0,drug_release/104..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0005023661445413,24.08048156818616,True
+C_105,C,105,PAPER:11,10.1016/j.ejpb.2020.09.008,liposome,98.9,HEPES + CD,24.0,drug_release/105..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.000376774608406,24.07828371630379,True
+C_106,C,106,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,102.0,,24.0,drug_release/106..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.1320422535211269,23.98767605633803,False
+C_107,C,107,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,102.0,,24.0,drug_release/107..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.1100352112676068,23.943661971830984,False
+C_108,C,108,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,102.0,,24.0,drug_release/108..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.308098591549296,23.943661971830984,False
+C_109,C,109,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,102.0,,24.0,drug_release/109..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.1129244396067239,24.12703432535232,True
+C_10,C,10,PAPER:3,10.1016/j.nano.2015.06.007,liposome,84.4,NaCl + Histidine,48.0,drug_release/10..csv,Digitised author CSV (headerless; originally reported coordinates),4,0.0068885546664212,48.09836856063652,True
+C_110,C,110,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,102.0,,24.0,drug_release/110..csv,Digitised author CSV (headerless; originally reported coordinates),7,-0.1573587509852156,24.09378520270014,True
+C_111,C,111,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,102.0,,24.0,drug_release/111..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.1595651443778027,24.07374379605081,True
+C_112,C,112,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,102.0,,24.0,drug_release/112..csv,Digitised author CSV (headerless; originally reported coordinates),25,-0.0472348257272807,24.058022036575387,True
+C_113,C,113,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,100.0,,24.0,drug_release/113..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0476426083954288,24.00405879682364,True
+C_114,C,114,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,95.3,,24.0,drug_release/114..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0238213041977148,24.09914012228043,True
+C_115,C,115,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,102.0,,24.0,drug_release/115..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0614518045515151,24.047005717361003,True
+C_116,C,116,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,102.0,,24.0,drug_release/116..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0,24.0896128230982,True
+C_117,C,117,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,102.0,,24.0,drug_release/117..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0496036146324012,24.16224595704669,True
+C_118,C,118,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,117.4,,24.0,drug_release/118..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0496036146324012,24.089947395034027,True
+C_119,C,119,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,115.8,,24.0,drug_release/119..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.099650779,24.04222887,True
+C_11,C,11,PAPER:3,10.1016/j.nano.2015.06.007,liposome,10550.0,Ammonium Sulfate,48.0,drug_release/11..csv,Digitised author CSV (headerless; originally reported coordinates),4,0.451062559557295,48.11875868244912,True
+C_120,C,120,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,88.6,,24.0,drug_release/120..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.1744997501338048,24.09493732646128,True
+C_121,C,121,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,102.0,,24.0,drug_release/121..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.1762147222763195,24.02513842130158,True
+C_122,C,122,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,102.0,,24.0,drug_release/122..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.2799843219231777,24.07649594983016,True
+C_123,C,123,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,102.0,,24.0,drug_release/123..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.280114972563366,23.99131173242749,False
+C_124,C,124,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,102.0,,24.0,drug_release/124..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.3735301802978839,24.050104520512143,True
+C_125,C,125,PAPER:12,10.1016/j.ejpb.2018.11.010,liposome,102.0,,24.0,drug_release/125..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.1870263914293186,23.96309119414684,False
+C_126,C,126,PAPER:13,10.1016/j.ajps.2022.04.007,liposome,120.0,,1.3,drug_release/126..csv,Digitised author CSV (headerless; originally reported coordinates),15,0.0024654381919627,1.251704446369799,False
+C_127,C,127,PAPER:14,10.1016/j.ejpb.2020.03.001,liposome,,KRB BS 20.0 mM PL 4.0 mM,12.0,drug_release/127..csv,Digitised author CSV (headerless; originally reported coordinates),11,-0.0353862594180744,12.054864934327108,True
+C_12,C,12,PAPER:3,10.1016/j.nano.2015.06.007,liposome,10550.0,NaCl + Histidine,48.0,drug_release/12..csv,Digitised author CSV (headerless; originally reported coordinates),4,0.0066130124797645,48.10057289812977,True
+C_131,C,131,PAPER:14,10.1016/j.ejpb.2020.03.001,liposome,,KRB BS 20.0 mM PL 4.0 mM - BSA,12.0,drug_release/131..csv,Digitised author CSV (headerless; originally reported coordinates),11,0.0003246445818172,12.070123229672513,True
+C_132,C,132,PAPER:14,10.1016/j.ejpb.2020.03.001,liposome,,KRB BS 20.0 mM PL 4.0 mM,12.0,drug_release/132..csv,Digitised author CSV (headerless; originally reported coordinates),11,4.44e-16,11.97637795,False
+C_133,C,133,PAPER:14,10.1016/j.ejpb.2020.03.001,liposome,,KRB BS 20.0 mM PL 4.0 mM - BSA,12.0,drug_release/133..csv,Digitised author CSV (headerless; originally reported coordinates),11,4.440892098500626e-16,12.000000000000002,True
+C_134,C,134,PAPER:14,10.1016/j.ejpb.2020.03.001,liposome,,PBS BS 19.9 mM PL 7.9 mM - BSA,12.0,drug_release/134..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.0682788051209102,12.000000000000004,False
+C_135,C,135,PAPER:14,10.1016/j.ejpb.2020.03.001,liposome,,PBS BS 19.9 mM PL 7.9 mM ,12.0,drug_release/135..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.0170697012802274,12.0,False
+C_136,C,136,PAPER:14,10.1016/j.ejpb.2020.03.001,liposome,,KRB BS  20.0 mM PL 4.0 mM - BSA ,12.0,drug_release/136..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.0341394025604548,11.999999999999996,False
+C_137,C,137,PAPER:14,10.1016/j.ejpb.2020.03.001,liposome,,KRB BS  20.0 mM PL 4.0 mM,12.0,drug_release/137..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.0341394025604548,12.0,True
+C_138,C,138,PAPER:14,10.1016/j.ejpb.2020.03.001,liposome,,PBS BS 19.9 mM PL 7.9 mM - BSA,250.0,drug_release/138..csv,Digitised author CSV (headerless; originally reported coordinates),7,7.927699381626852e-05,12.01958141747265,False
+C_139,C,139,PAPER:14,10.1016/j.ejpb.2020.03.001,liposome,,PBS BS 19.9 mM PL 7.9 mM ,250.0,drug_release/139..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.0253686380212458,12.025210084033615,True
+C_13,C,13,PAPER:3,10.1016/j.nano.2015.06.007,liposome,84.4,Ammonium Sulfate + NaCl + Histidine ,48.0,drug_release/13..csv,Digitised author CSV (headerless; originally reported coordinates),5,0.2723146747352416,47.92738275340393,False
+C_140,C,140,PAPER:14,10.1016/j.ejpb.2020.03.001,liposome,,KRB BS  20.0 mM PL 4.0 mM - BSA ,250.0,drug_release/140..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.0252893610274296,12.023307436182018,False
+C_141,C,141,PAPER:14,10.1016/j.ejpb.2020.03.001,liposome,,KRB BS  20.0 mM PL 4.0 mM,250.0,drug_release/141..csv,Digitised author CSV (headerless; originally reported coordinates),7,-0.0250515300459808,12.025210084033615,True
+C_14,C,14,PAPER:3,10.1016/j.nano.2015.06.007,liposome,84.4,Ammonium Sulfate + NaCl + Histidine ,48.0,drug_release/14..csv,Digitised author CSV (headerless; originally reported coordinates),5,0.2723146747352416,48.018154311649,True
+C_15,C,15,PAPER:3,10.1016/j.nano.2015.06.007,liposome,84.4,Ammonium Sulfate + NaCl + Histidine ,48.0,drug_release/15..csv,Digitised author CSV (headerless; originally reported coordinates),5,-0.140847404265191,48.17047507000944,True
+C_16,C,16,PAPER:3,10.1016/j.nano.2015.06.007,liposome,84.4,Ammonium Sulfate + NaCl + Histidine ,48.0,drug_release/16..csv,Digitised author CSV (headerless; originally reported coordinates),5,0.1405159986080946,48.09491458019189,True
+C_173,C,173,PAPER:16,10.1016/j.colsurfa.2021.126166,liposome,135.0,,72.0,drug_release/173..csv,Digitised author CSV (headerless; originally reported coordinates),9,0.0660073229609619,71.88591413357727,False
+C_174,C,174,PAPER:16,10.1016/j.colsurfa.2021.126166,liposome,200.0,,72.0,drug_release/174..csv,Digitised author CSV (headerless; originally reported coordinates),9,0.0660948658296085,71.9127022513837,False
+C_175,C,175,PAPER:17,10.1016/j.bbamem.2007.05.021,liposome,168.0,first diluted in 0.9% NaCl then into FCS,1.0,drug_release/175..csv,Digitised author CSV (headerless; originally reported coordinates),29,1.917601205906215e-05,0.0163137856668527,False
+C_176,C,176,PAPER:17,10.1016/j.bbamem.2007.05.021,liposome,141.0,first diluted in 0.9% NaCl then into FCS,1.0,drug_release/176..csv,Digitised author CSV (headerless; originally reported coordinates),29,1.921838998626561e-05,0.016395532688426,False
+C_177,C,177,PAPER:17,10.1016/j.bbamem.2007.05.021,liposome,170.0,first diluted in 0.9% NaCl then into FCS,1.0,drug_release/177..csv,Digitised author CSV (headerless; originally reported coordinates),27,1.921838998626561e-05,0.0165379013348623,True
+C_178,C,178,PAPER:17,10.1016/j.bbamem.2007.05.021,liposome,153.0,first diluted in 0.9% NaCl then into FCS,1.0,drug_release/178..csv,Digitised author CSV (headerless; originally reported coordinates),27,1.926076791346808e-05,0.0164022707788512,True
+C_179,C,179,PAPER:17,10.1016/j.bbamem.2007.05.021,liposome,141.0,first diluted in 0.9% NaCl then into FCS,1.0,drug_release/179..csv,Digitised author CSV (headerless; originally reported coordinates),28,1.917601205906314e-05,0.0165778213422869,False
+C_17,C,17,PAPER:3,10.1016/j.nano.2015.06.007,liposome,84.4,Ammonium Sulfate + NaCl + Histidine ,48.0,drug_release/17..csv,Digitised author CSV (headerless; originally reported coordinates),5,-3.552713678800501e-15,48.17478334355168,True
+C_180,C,180,PAPER:17,10.1016/j.bbamem.2007.05.021,liposome,,HN buffer,0.33,drug_release/180..csv,Digitised author CSV (headerless; originally reported coordinates),25,-0.0003837928934585,0.3333399423130485,True
+C_181,C,181,PAPER:17,10.1016/j.bbamem.2007.05.021,liposome,,HN buffer,0.33,drug_release/181..csv,Digitised author CSV (headerless; originally reported coordinates),22,5.192769776189247e-06,0.3162684756388287,True
+C_182,C,182,PAPER:17,10.1016/j.bbamem.2007.05.021,liposome,,HN buffer,0.33,drug_release/182..csv,Digitised author CSV (headerless; originally reported coordinates),23,8.025189654103926e-06,0.3166673747716361,True
+C_183,C,183,PAPER:17,10.1016/j.bbamem.2007.05.021,liposome,,HN buffer,0.33,drug_release/183..csv,Digitised author CSV (headerless; originally reported coordinates),23,0.0003965387829091,0.3172253614875869,False
+C_184,C,184,PAPER:17,10.1016/j.bbamem.2007.05.021,liposome,,HN buffer,0.33,drug_release/184..csv,Digitised author CSV (headerless; originally reported coordinates),23,8.969329613413752e-06,0.3170049048070886,False
+C_185,C,185,PAPER:17,10.1016/j.bbamem.2007.05.021,liposome,,HN buffer,0.33,drug_release/185..csv,Digitised author CSV (headerless; originally reported coordinates),24,7.553119674449012e-06,0.3166253605434469,False
+C_186,C,186,PAPER:17,10.1016/j.bbamem.2007.05.021,liposome,,FCS,0.33,drug_release/186..csv,Digitised author CSV (headerless; originally reported coordinates),11,0.006005405933103,0.3325406461900171,True
+C_187,C,187,PAPER:17,10.1016/j.bbamem.2007.05.021,liposome,,FCS,0.33,drug_release/187..csv,Digitised author CSV (headerless; originally reported coordinates),21,5.5930459117892186e-06,0.3166050414698931,True
+C_188,C,188,PAPER:17,10.1016/j.bbamem.2007.05.021,liposome,,FCS,0.33,drug_release/188..csv,Digitised author CSV (headerless; originally reported coordinates),23,5.084587192527578e-06,0.3171399400425478,True
+C_189,C,189,PAPER:17,10.1016/j.bbamem.2007.05.021,liposome,,FCS,0.33,drug_release/189..csv,Digitised author CSV (headerless; originally reported coordinates),23,6.101504631036055e-06,0.3172940030344816,True
+C_18,C,18,PAPER:3,10.1016/j.nano.2015.06.007,liposome,84.4,Ammonium sulfate + NaCl + Histidine,48.0,drug_release/18..csv,Digitised author CSV (headerless; originally reported coordinates),5,0.1685393258426941,47.86516853932584,False
+C_190,C,190,PAPER:17,10.1016/j.bbamem.2007.05.021,liposome,,FCS,0.33,drug_release/190..csv,Digitised author CSV (headerless; originally reported coordinates),23,0.0008053986112975,0.316917743582234,True
+C_191,C,191,PAPER:17,10.1016/j.bbamem.2007.05.021,liposome,,FCS,0.33,drug_release/191..csv,Digitised author CSV (headerless; originally reported coordinates),24,0.0004057500579642,0.3165409756712672,True
+C_192,C,192,PAPER:18,10.1016/j.jconrel.2007.10.009,liposome,170.0,first diluted in 0.9% NaCl then into FCS,24.0,drug_release/192..csv,Digitised author CSV (headerless; originally reported coordinates),10,0.0,24.08192842354334,True
+C_193,C,193,PAPER:18,10.1016/j.jconrel.2007.10.009,liposome,169.0,first diluted in 0.9% NaCl then into FCS,24.0,drug_release/193..csv,Digitised author CSV (headerless; originally reported coordinates),10,0.1045844424726407,24.06805678793257,True
+C_194,C,194,PAPER:18,10.1016/j.jconrel.2007.10.009,liposome,174.0,first diluted in 0.9% NaCl then into FCS,24.0,drug_release/194..csv,Digitised author CSV (headerless; originally reported coordinates),10,0.0007098491570536,24.136498077491872,True
+C_195,C,195,PAPER:18,10.1016/j.jconrel.2007.10.009,liposome,170.0,first diluted in 0.9% NaCl then into FCS,24.0,drug_release/195..csv,Digitised author CSV (headerless; originally reported coordinates),10,0.0521147589470567,24.108902691511396,True
+C_196,C,196,PAPER:18,10.1016/j.jconrel.2007.10.009,liposome,176.0,first diluted in 0.9% NaCl then into FCS,24.0,drug_release/196..csv,Digitised author CSV (headerless; originally reported coordinates),10,0.000828157349896,24.00786749482402,True
+C_197,C,197,PAPER:18,10.1016/j.jconrel.2007.10.009,liposome,170.0,first diluted in 0.9% NaCl then into FCS,0.03,drug_release/197..csv,Digitised author CSV (headerless; originally reported coordinates),29,0.0001444564824846,0.0327193932827735,True
+C_198,C,198,PAPER:18,10.1016/j.jconrel.2007.10.009,liposome,169.0,first diluted in 0.9% NaCl then into FCS,0.03,drug_release/198..csv,Digitised author CSV (headerless; originally reported coordinates),30,0.0002166847237269,0.0327555074033947,True
+C_199,C,199,PAPER:18,10.1016/j.jconrel.2007.10.009,liposome,174.0,first diluted in 0.9% NaCl then into FCS,0.03,drug_release/199..csv,Digitised author CSV (headerless; originally reported coordinates),30,7.222824124232573e-05,0.0330083062477428,True
+C_19,C,19,PAPER:3,10.1016/j.nano.2015.06.007,liposome,84.4,Ammonium sulfate + NaCl + Histidine,48.0,drug_release/19..csv,Digitised author CSV (headerless; originally reported coordinates),5,0.0,47.86516853932584,False
+C_1,C,1,PAPER:1,10.1016/j.ijpharm.2016.06.117,liposome,97.2,RMPI 1640 + FCS,72.0,drug_release/1..csv,Digitised author CSV (headerless; originally reported coordinates),10,0.3806502775574962,72.00634417129262,True
+C_200,C,200,PAPER:18,10.1016/j.jconrel.2007.10.009,liposome,176.0,first diluted in 0.9% NaCl then into FCS,0.03,drug_release/200..csv,Digitised author CSV (headerless; originally reported coordinates),30,0.0001444564824846,0.0325027085590465,True
+C_201,C,201,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,788.0,PBS,24.0,drug_release/201..csv,Digitised author CSV (headerless; originally reported coordinates),13,0.0566706929087947,24.07043467395448,True
+C_202,C,202,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,1370.0,PBS,24.0,drug_release/202..csv,Digitised author CSV (headerless; originally reported coordinates),14,0.0282968995799679,24.0680894146143,True
+C_203,C,203,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,1670.0,PBS,24.0,drug_release/203..csv,Digitised author CSV (headerless; originally reported coordinates),15,0.0566322460343657,24.03287207763705,True
+C_204,C,204,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,820.0,PBS,24.0,drug_release/204..csv,Digitised author CSV (headerless; originally reported coordinates),15,0.0282968995799679,24.067628052121147,True
+C_205,C,205,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,795.0,PBS,24.0,drug_release/205..csv,Digitised author CSV (headerless; originally reported coordinates),14,0.0566706929087947,24.035140443228386,True
+C_206,C,206,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,788.0,PBS,24.0,drug_release/206..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.0001151462957675,24.0697786552352,True
+C_207,C,207,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,1370.0,PBS,24.0,drug_release/207..csv,Digitised author CSV (headerless; originally reported coordinates),10,0.0,24.03103193,True
+C_208,C,208,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,1670.0,PBS,24.0,drug_release/208..csv,Digitised author CSV (headerless; originally reported coordinates),13,0.0488796025533684,24.02688666006174,True
+C_209,C,209,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,820.0,PBS,24.0,drug_release/209..csv,Digitised author CSV (headerless; originally reported coordinates),13,0.0491098951449036,24.068569619129637,True
+C_20,C,20,PAPER:3,10.1016/j.nano.2015.06.007,liposome,84.4,Ammonium sulfate + NaCl + Histidine,48.0,drug_release/20..csv,Digitised author CSV (headerless; originally reported coordinates),5,0.1685393258426977,47.696629213483135,False
+C_210,C,210,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,795.0,PBS,24.0,drug_release/210..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.0491098951449036,24.046173664602826,True
+C_211,C,211,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,30.0,PBS,24.0,drug_release/211..csv,Digitised author CSV (headerless; originally reported coordinates),15,-0.0497925311203326,24.1390949937391,True
+C_212,C,212,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,32.0,PBS,24.0,drug_release/212..csv,Digitised author CSV (headerless; originally reported coordinates),14,-0.0246900243070049,24.125807164428288,True
+C_213,C,213,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,35.0,PBS,24.0,drug_release/213..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.0,24.132289032384783,True
+C_214,C,214,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,31.0,PBS,24.0,drug_release/214..csv,Digitised author CSV (headerless; originally reported coordinates),12,-0.024483783053844,24.14065653465589,True
+C_215,C,215,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,30.0,PBS,24.0,drug_release/215..csv,Digitised author CSV (headerless; originally reported coordinates),13,0.0004124825063218,24.096638758624074,True
+C_216,C,216,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,30.0,PBS,24.0,drug_release/216..csv,Digitised author CSV (headerless; originally reported coordinates),11,0.0,24.049016303554986,True
+C_217,C,217,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,32.0,PBS,24.0,drug_release/217..csv,Digitised author CSV (headerless; originally reported coordinates),13,0.050102871860397,24.02571544989461,True
+C_218,C,218,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,35.0,PBS,24.0,drug_release/218..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.0252928955536226,24.034951280490567,True
+C_219,C,219,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,31.0,PBS,24.0,drug_release/219..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.0505857911072444,24.01038276380721,True
+C_21,C,21,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,141.3,HBS,1.0,drug_release/21..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.03587473410153,1.0000410654007574,True
+C_220,C,220,PAPER:19,10.1016/0378-5173(92)90015-T,liposome,30.0,PBS,24.0,drug_release/220..csv,Digitised author CSV (headerless; originally reported coordinates),11,0.0503443314838198,24.017686917415773,True
+C_221,C,221,PAPER:20,10.1016/S0378-5173(97)00264-0,liposome,,HEPES-CD,5.0,drug_release/221..csv,Digitised author CSV (headerless; originally reported coordinates),18,0.0187265917602994,5.0,False
+C_222,C,222,PAPER:20,10.1016/S0378-5173(97)00264-0,liposome,,HEPES-CD,5.0,drug_release/222..csv,Digitised author CSV (headerless; originally reported coordinates),18,0.0093632958801497,4.999999999999998,False
+C_223,C,223,PAPER:20,10.1016/S0378-5173(97)00264-0,liposome,,HEPES-CD,5.0,drug_release/223..csv,Digitised author CSV (headerless; originally reported coordinates),18,0.0093632958801497,4.999999999999998,False
+C_224,C,224,PAPER:20,10.1016/S0378-5173(97)00264-0,liposome,,HEPES-CD,5.0,drug_release/224..csv,Digitised author CSV (headerless; originally reported coordinates),18,0.0095575560488958,4.995457535174565,False
+C_225,C,225,PAPER:20,10.1016/S0378-5173(97)00264-0,liposome,,HEPES-CD,5.0,drug_release/225..csv,Digitised author CSV (headerless; originally reported coordinates),17,0.0191676261420161,5.002008662191595,True
+C_226,C,226,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,PBS - RV,24.0,drug_release/226..csv,Digitised author CSV (headerless; originally reported coordinates),4,1.9339248560240168,24.11774555092473,True
+C_227,C,227,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,PBS - R45,24.0,drug_release/227..csv,Digitised author CSV (headerless; originally reported coordinates),4,1.930842205957365,24.0723494725748,True
+C_228,C,228,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,PBS - RH,24.0,drug_release/228..csv,Digitised author CSV (headerless; originally reported coordinates),4,1.9746158369038,24.008489942773032,True
+C_229,C,229,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,PBS - H,24.0,drug_release/229..csv,Digitised author CSV (headerless; originally reported coordinates),4,1.973317878981,23.9886311865542,False
+C_22,C,22,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,148.3,HBS,1.0,drug_release/22..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0381169049828757,1.00223806434127,True
+C_230,C,230,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,PBS,168.0,drug_release/230..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.8065941523967339,168.76593167214605,True
+C_231,C,231,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,0.5% HSA,168.0,drug_release/231..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.5464476886532594,168.4268538755971,True
+C_232,C,232,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,5% HSA,168.0,drug_release/232..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.9635227193945894,168.65173811669672,True
+C_233,C,233,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,10% HSA,168.0,drug_release/233..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.9560499304899324,168.48757028544742,True
+C_234,C,234,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,,144.0,drug_release/234..csv,Digitised author CSV (headerless; originally reported coordinates),73,0.2448979591836746,140.0816326530612,True
+C_235,C,235,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,,144.0,drug_release/235..csv,Digitised author CSV (headerless; originally reported coordinates),62,-0.244897959183671,92.0816326530612,True
+C_236,C,236,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,,144.0,drug_release/236..csv,Digitised author CSV (headerless; originally reported coordinates),66,1.224489795918366,141.0612244897959,True
+C_237,C,237,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,,144.0,drug_release/237..csv,Digitised author CSV (headerless; originally reported coordinates),64,0.7346938775510203,141.18367346938777,True
+C_238,C,238,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,,144.0,drug_release/238..csv,Digitised author CSV (headerless; originally reported coordinates),70,0.114612404150975,140.5055409542905,True
+C_239,C,239,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,,144.0,drug_release/239..csv,Digitised author CSV (headerless; originally reported coordinates),64,0.7622944156935034,141.53412631750075,True
+C_23,C,23,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,141.3,HBS,1.0,drug_release/23..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.0313986054189903,1.0031702489384595,True
+C_240,C,240,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,,144.0,drug_release/240..csv,Digitised author CSV (headerless; originally reported coordinates),49,0.007315685371342,36.36724740564121,True
+C_241,C,241,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,,144.0,drug_release/241..csv,Digitised author CSV (headerless; originally reported coordinates),44,0.5477009781342339,43.318123933129215,True
+C_242,C,242,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,,144.0,drug_release/242..csv,Digitised author CSV (headerless; originally reported coordinates),81,0.1073490801705432,85.17881957873949,True
+C_243,C,243,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,,144.0,drug_release/243..csv,Digitised author CSV (headerless; originally reported coordinates),78,0.1090963693696558,116.38409420800932,True
+C_244,C,244,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,,144.0,drug_release/244..csv,Digitised author CSV (headerless; originally reported coordinates),71,-0.103854501772318,141.49209397139725,True
+C_245,C,245,PAPER:21,10.1016/j.jconrel.2018.12.029,liposome,25500.0,,144.0,drug_release/245..csv,Digitised author CSV (headerless; originally reported coordinates),79,0.32029995131251,116.17212618704188,True
+C_24,C,24,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,148.3,HBS,1.0,drug_release/24..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.0313903923388388,1.005428845980108,True
+C_250,C,250,PAPER:22,10.1016/j.molliq.2021.115405,liposome,,,3.0,drug_release/250..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.0026283957691014,2.9995513234442592,False
+C_251,C,251,PAPER:22,10.1016/j.molliq.2021.115405,liposome,,,3.0,drug_release/251..csv,Digitised author CSV (headerless; originally reported coordinates),12,-1.2974614086225245e-05,3.017142708861553,True
+C_252,C,252,PAPER:22,10.1016/j.molliq.2021.115405,liposome,,,3.0,drug_release/252..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.0028490028490028,2.9914529914529924,False
+C_253,C,253,PAPER:22,10.1016/j.molliq.2021.115405,liposome,,,3.0,drug_release/253..csv,Digitised author CSV (headerless; originally reported coordinates),11,0.1628862897500093,3.011915935613063,True
+C_254,C,254,PAPER:22,10.1016/j.molliq.2021.115405,liposome,,,,drug_release/254..csv,Digitised author CSV (headerless; originally reported coordinates),12,-1.1102230246251563e-16,3.007208481980464,True
+C_255,C,255,PAPER:22,10.1016/j.molliq.2021.115405,liposome,,,,drug_release/255..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.0054797812092229,3.004915784239455,False
+C_256,C,256,PAPER:22,10.1016/j.molliq.2021.115405,liposome,,,,drug_release/256..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.0082396953748909,3.005863566129478,False
+C_257,C,257,PAPER:22,10.1016/j.molliq.2021.115405,liposome,,,,drug_release/257..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.0027732632063727,3.0072618781432814,False
+C_258,C,258,PAPER:22,10.1016/j.molliq.2021.115405,liposome,,,3.0,drug_release/258..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.0059452841121795,3.01212778654305,True
+C_259,C,259,PAPER:22,10.1016/j.molliq.2021.115405,liposome,,,3.0,drug_release/259..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.0029726420560898,3.0153339403816,True
+C_25,C,25,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,141.3,FBS,1.0,drug_release/25..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.0184537880255764,0.9983026545243172,True
+C_260,C,260,PAPER:22,10.1016/j.molliq.2021.115405,liposome,,,3.0,drug_release/260..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.0059008056774251,3.00923298174778,True
+C_261,C,261,PAPER:22,10.1016/j.molliq.2021.115405,liposome,,,3.0,drug_release/261..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.011890568224359,3.014955873686186,True
+C_262,C,262,PAPER:22,10.1016/j.molliq.2021.115405,liposome,,,3.0,drug_release/262..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.0029325869745476,3.011106626041664,True
+C_263,C,263,PAPER:22,10.1016/j.molliq.2021.115405,liposome,,,3.0,drug_release/263..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.0029690619369175,3.012456199649354,True
+C_264,C,264,PAPER:22,10.1016/j.molliq.2021.115405,liposome,,,3.0,drug_release/264..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.0028596370498076,3.013167461415569,True
+C_265,C,265,PAPER:22,10.1016/j.molliq.2021.115405,liposome,,,3.0,drug_release/265..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.0087612859612731,3.0120549750632843,True
+C_267,C,267,PAPER:23,10.2147/IJN.S109547,liposome,110.5,saline,24.0,drug_release/267..csv,Digitised author CSV (headerless; originally reported coordinates),9,0.1227633482334837,22.97413107789347,True
+C_268,C,268,PAPER:23,10.2147/IJN.S109547,liposome,145.8,saline,24.0,drug_release/268..csv,Digitised author CSV (headerless; originally reported coordinates),10,0.0818943609659461,23.049796046029734,False
+C_269,C,269,PAPER:23,10.2147/IJN.S109547,liposome,110.5,saline + plasma,24.0,drug_release/269..csv,Digitised author CSV (headerless; originally reported coordinates),10,-0.0210076240494334,22.99881880924257,True
+C_26,C,26,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,148.3,FBS,1.0,drug_release/26..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0367990699476845,0.9995737260220888,True
+C_270,C,270,PAPER:23,10.2147/IJN.S109547,liposome,145.8,saline + plasma,24.0,drug_release/270..csv,Digitised author CSV (headerless; originally reported coordinates),10,0.0141352414607727,23.041693105165024,True
+C_271,C,271,PAPER:24,10.1016/j.ijpharm.2023.123710,liposome,131.0,PBS,72.0,drug_release/271..csv,Digitised author CSV (headerless; originally reported coordinates),9,-0.3853403864043905,72.12007666548283,True
+C_272,C,272,PAPER:24,10.1016/j.ijpharm.2023.123710,liposome,159.3,PBS,72.0,drug_release/272..csv,Digitised author CSV (headerless; originally reported coordinates),9,0.0985781227309097,72.32309928697649,True
+C_273,C,273,PAPER:25,10.1016/j.ejpb.2021.08.013,liposome,145.1,PBS,24.0,drug_release/273..csv,Digitised author CSV (headerless; originally reported coordinates),10,0.0426560427247313,24.031116243726725,True
+C_274,C,274,PAPER:25,10.1016/j.ejpb.2021.08.013,liposome,101.7,PBS,24.0,drug_release/274..csv,Digitised author CSV (headerless; originally reported coordinates),10,-0.0834057341442227,23.916594265855775,True
+C_275,C,275,PAPER:25,10.1016/j.ejpb.2021.08.013,liposome,136.0,PBS,24.0,drug_release/275..csv,Digitised author CSV (headerless; originally reported coordinates),9,0.0660265636671697,23.99513546012717,False
+C_276,C,276,PAPER:25,10.1016/j.ejpb.2021.08.013,liposome,140.4,PBS,24.0,drug_release/276..csv,Digitised author CSV (headerless; originally reported coordinates),9,-0.0002467829669496,23.972607090668745,True
+C_277,C,277,PAPER:25,10.1016/j.ejpb.2021.08.013,liposome,128.6,PBS + 3 BSA,48.0,drug_release/277..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.0764178831124624,47.926375101231365,False
+C_278,C,278,PAPER:25,10.1016/j.ejpb.2021.08.013,liposome,128.6,PBS + serum ,48.0,drug_release/278..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.1452040275569697,48.04859157800335,True
+C_279,C,279,PAPER:25,10.1016/j.ejpb.2021.08.013,liposome,128.6,PBS + tissue homogenate,48.0,drug_release/279..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.0709499015968706,47.85817991579681,False
+C_27,C,27,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,141.3,FBS,1.0,drug_release/27..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0349206349206349,1.003174603174603,True
+C_280,C,280,PAPER:26,10.1208/s12249-017-0877-z,liposome,206.7,PBS,120.0,drug_release/280..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.4559270516717362,119.90881458966564,False
+C_281,C,281,PAPER:26,10.1208/s12249-017-0877-z,liposome,175.9,PBS + Tween 80,120.0,drug_release/281..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.0001263910919604,48.04062209695461,True
+C_282,C,282,PAPER:27,10.1021/acs.molpharmaceut.1c00820,liposome,104.1,PBS + Tween 80,72.0,drug_release/282..csv,Digitised author CSV (headerless; originally reported coordinates),9,0.0674157303370819,72.06741573033707,True
+C_283,C,283,PAPER:28,10.2147/IJN.S339979,liposome,181.77,PBS,36.0,drug_release/283..csv,Digitised author CSV (headerless; originally reported coordinates),9,0.1073222880170341,36.21329104085827,True
+C_284,C,284,PAPER:29,10.1016/j.jconrel.2024.06.025,liposome,,serum,14.0,drug_release/284..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0134049978969406,12.05915216197732,True
+C_285,C,285,PAPER:29,10.1016/j.jconrel.2024.06.025,liposome,168.3,serum,14.0,drug_release/285..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0134049978969401,12.04587559519796,True
+C_286,C,286,PAPER:29,10.1016/j.jconrel.2024.06.025,liposome,,PBS - 7.4,72.0,drug_release/286..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.1722282023681387,72.27599879192444,True
+C_287,C,287,PAPER:29,10.1016/j.jconrel.2024.06.025,liposome,168.3,PBS - 7.4,72.0,drug_release/287..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.3442085943731552,72.19546042391057,True
+C_288,C,288,PAPER:29,10.1016/j.jconrel.2024.06.025,liposome,,PBS - 5.5,24.0,drug_release/288..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0568176430989222,24.177542690269185,True
+C_289,C,289,PAPER:29,10.1016/j.jconrel.2024.06.025,liposome,168.3,PBS - 5.5,24.0,drug_release/289..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.0568176430989195,24.08836956830918,True
+C_28,C,28,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,148.3,FBS,1.0,drug_release/28..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0317460317460317,1.0031746031746034,True
+C_290,C,290,PAPER:30,10.1208/s12249-021-01940-z,liposome,166.65,pH 1.2,24.0,drug_release/290..csv,Digitised author CSV (headerless; originally reported coordinates),16,-0.0489236790606648,24.02152641878669,True
+C_291,C,291,PAPER:30,10.1208/s12249-021-01940-z,liposome,166.65,PBS,24.0,drug_release/291..csv,Digitised author CSV (headerless; originally reported coordinates),16,0.0990810664483241,24.03239270774019,True
+C_292,C,292,PAPER:30,10.1208/s12249-021-01940-z,liposome,166.65,DDW,24.0,drug_release/292..csv,Digitised author CSV (headerless; originally reported coordinates),16,0.0,24.057492931196983,True
+C_293,C,293,PAPER:31,10.1016/j.jconrel.2017.02.026,liposome,187.0,,48.0,drug_release/293..csv,Digitised author CSV (headerless; originally reported coordinates),9,0.0420691827123782,48.01499959717879,True
+C_294,C,294,PAPER:32,10.1016/j.ejpb.2020.02.001,liposome,104.0,"Me-B-CD, FBS, pen-strep",74.0,drug_release/294..csv,Digitised author CSV (headerless; originally reported coordinates),15,0.222962578591563,74.23524385615245,True
+C_295,C,295,PAPER:33,10.1038/s41467-023-41946-8,liposome,1050.0,PBS,168.0,drug_release/295..csv,Digitised author CSV (headerless; originally reported coordinates),12,-0.0089314936494275,167.49202129868831,True
+C_296,C,296,PAPER:33,10.1038/s41467-023-41946-8,liposome,,PBS,168.0,drug_release/296..csv,Digitised author CSV (headerless; originally reported coordinates),11,-0.0089314936494346,167.91291793691803,True
+C_297,C,297,PAPER:33,10.1038/s41467-023-41946-8,liposome,,PBS,168.0,drug_release/297..csv,Digitised author CSV (headerless; originally reported coordinates),11,-0.199004842876505,167.7320551905169,True
+C_298,C,298,PAPER:33,10.1038/s41467-023-41946-8,liposome,100.0,PBS,168.0,drug_release/298..csv,Digitised author CSV (headerless; originally reported coordinates),10,0.4285714285714306,96.10714285714288,False
+C_299,C,299,PAPER:33,10.1038/s41467-023-41946-8,liposome,100.0,PBS,168.0,drug_release/299..csv,Digitised author CSV (headerless; originally reported coordinates),9,0.0,95.78571428571428,False
+C_29,C,29,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,156.2,HBS,1.0,drug_release/29..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.0198158653693784,0.999992076823123,True
+C_2,C,2,PAPER:1,10.1016/j.ijpharm.2016.06.117,liposome,93.8,RMPI 1640 + FCS,72.0,drug_release/2..csv,Digitised author CSV (headerless; originally reported coordinates),9,0.6344171292624914,71.94290245836638,True
+C_300,C,300,PAPER:33,10.1038/s41467-023-41946-8,liposome,1260.0,PBS,168.0,drug_release/300..csv,Digitised author CSV (headerless; originally reported coordinates),12,-0.3579276042036241,168.39965421362626,True
+C_301,C,301,PAPER:33,10.1038/s41467-023-41946-8,liposome,1140.0,PBS,168.0,drug_release/301..csv,Digitised author CSV (headerless; originally reported coordinates),11,0.4066989658664965,167.57812772161606,False
+C_302,C,302,PAPER:33,10.1038/s41467-023-41946-8,liposome,,saline,168.0,drug_release/302..csv,Digitised author CSV (headerless; originally reported coordinates),12,-0.3331198447355632,168.92572537603104,True
+C_303,C,303,PAPER:33,10.1038/s41467-023-41946-8,liposome,,saline,168.0,drug_release/303..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.7510140708393891,168.81731198447358,True
+C_304,C,304,PAPER:33,10.1038/s41467-023-41946-8,liposome,,saline,168.0,drug_release/304..csv,Digitised author CSV (headerless; originally reported coordinates),11,-1.0656450598780367,168.48393747532498,True
+C_305,C,305,PAPER:33,10.1038/s41467-023-41946-8,liposome,,saline,168.0,drug_release/305..csv,Digitised author CSV (headerless; originally reported coordinates),11,-0.3544780593370262,168.9666466829461,True
+C_306,C,306,PAPER:33,10.1038/s41467-023-41946-8,liposome,,PBS,168.0,drug_release/306..csv,Digitised author CSV (headerless; originally reported coordinates),12,0.3423630322118427,168.57402185041508,True
+C_308,C,308,PAPER:34,10.1016/j.ijpharm.2021.120711,liposome,143.0,PBS,48.0,drug_release/308..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0472884765795376,48.06973162874428,True
+C_309,C,309,PAPER:34,10.1016/j.ijpharm.2021.120711,liposome,82.0,PBS,48.0,drug_release/309..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0474257435652534,48.08915490722324,True
+C_30,C,30,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,145.3,HBS,1.0,drug_release/30..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0154422717332741,1.000007923176877,True
+C_310,C,310,PAPER:34,10.1016/j.ijpharm.2021.120711,liposome,104.0,PBS,48.0,drug_release/310..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0474943770581131,48.11207849383799,True
+C_311,C,311,PAPER:34,10.1016/j.ijpharm.2021.120711,liposome,84.0,PBS,48.0,drug_release/311..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0945769531590716,48.028620166522,True
+C_312,C,312,PAPER:34,10.1016/j.ijpharm.2021.120711,liposome,110.0,PBS,48.0,drug_release/312..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.094576953,47.99615652,False
+C_313,C,313,PAPER:34,10.1016/j.ijpharm.2021.120711,liposome,266.0,PBS,48.0,drug_release/313..csv,Digitised author CSV (headerless; originally reported coordinates),6,-0.0469453091152418,48.04351363447231,True
+C_314,C,314,PAPER:35,10.1208/s12249-022-02489-1,liposome,103.9,,48.0,drug_release/314..csv,Digitised author CSV (headerless; originally reported coordinates),8,-0.0001523861125445,48.0849806554296,True
+C_315,C,315,PAPER:35,10.1208/s12249-022-02489-1,liposome,105.2,,48.0,drug_release/315..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.0418553855791934,48.12561695210842,True
+C_316,C,316,PAPER:35,10.1208/s12249-022-02489-1,liposome,101.1,,48.0,drug_release/316..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.0835583850458423,48.06684670803667,True
+C_317,C,317,PAPER:35,10.1208/s12249-022-02489-1,liposome,102.0,,48.0,drug_release/317..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.0418553855791934,48.03169631140948,True
+C_31,C,31,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,156.2,HBS,1.0,drug_release/31..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0352977529870376,1.000649700503914,True
+C_32,C,32,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,145.3,HBS,1.0,drug_release/32..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0352977529870376,1.0018183690932716,True
+C_33,C,33,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,156.2,FBS,1.0,drug_release/33..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.0158852572734319,1.001689313257437,True
+C_34,C,34,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,145.3,FBS,1.0,drug_release/34..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0349655200554943,1.003554086587506,True
+C_35,C,35,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,156.2,FBS,1.0,drug_release/35..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.038115640429265,1.0028440853633658,True
+C_36,C,36,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,145.3,FBS,1.0,drug_release/36..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0381482841637083,1.0044762720855267,True
+C_37,C,37,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,153.1,HBS,1.0,drug_release/37..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.0116731517509727,0.9980544747081712,True
+C_38,C,38,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,156.3,HBS,1.0,drug_release/38..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0350194552529182,0.9980544747081712,True
+C_39,C,39,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,153.1,HBS,1.0,drug_release/39..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0350194552529182,1.0,False
+C_3,C,3,PAPER:2,10.1007/978-1-60761-609-2_14,liposome,141.2,PBS + NaCl,10.0,drug_release/3..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.0546249999999979,10.0135,True
+C_40,C,40,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,156.3,HBS,1.0,drug_release/40..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0350194552529182,0.9980544747081712,True
+C_41,C,41,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,153.1,FBS,1.0,drug_release/41..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.0186176955254152,0.9968785650906326,True
+C_42,C,42,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,156.3,FBS,1.0,drug_release/42..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0372829255925973,0.9961497021168716,True
+C_43,C,43,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,153.1,FBS,1.0,drug_release/43..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0182532640385347,0.9994771200405628,True
+C_44,C,44,PAPER:4,10.1016/j.jconrel.2020.09.032,liposome,156.3,FBS,1.0,drug_release/44..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.037203701356319,0.9963715299784512,False
+C_45,C,45,PAPER:5,10.1016/j.jddst.2022.103825,liposome,127.2,PBS,48.0,drug_release/45..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.0012593401057827,48.20565023927461,True
+C_46,C,46,PAPER:5,10.1016/j.jddst.2022.103825,liposome,128.3,PBS,48.0,drug_release/46..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.0018890101586777,48.38006884392578,True
+C_47,C,47,PAPER:5,10.1016/j.jddst.2022.103825,liposome,135.1,PBS,48.0,drug_release/47..csv,Digitised author CSV (headerless; originally reported coordinates),7,-0.3469481991436502,48.008878347745785,True
+C_48,C,48,PAPER:5,10.1016/j.jddst.2022.103825,liposome,127.2,PBS + BSA,48.0,drug_release/48..csv,Digitised author CSV (headerless; originally reported coordinates),6,-0.0005897810601638,48.13517781898963,True
+C_49,C,49,PAPER:5,10.1016/j.jddst.2022.103825,liposome,128.3,PBS + BSA,48.0,drug_release/49..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.8253002968564687,48.41178513620666,True
+C_4,C,4,PAPER:2,10.1007/978-1-60761-609-2_14,liposome,141.2,PBS + NaCl + Human serum ,10.0,drug_release/4..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.0004046971853313,10.005733210125529,True
+C_50,C,50,PAPER:5,10.1016/j.jddst.2022.103825,liposome,135.1,PBS + BSA,48.0,drug_release/50..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.8253002968564687,48.14137052012136,True
+C_51,C,51,PAPER:5,10.1016/j.jddst.2022.103825,liposome,127.2,PBS + BSA,48.0,drug_release/51..csv,Digitised author CSV (headerless; originally reported coordinates),7,0.519480519480517,47.66233766233766,True
+C_52,C,52,PAPER:5,10.1016/j.jddst.2022.103825,liposome,128.3,PBS + BSA,48.0,drug_release/52..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.519480519480517,48.051948051948045,True
+C_53,C,53,PAPER:5,10.1016/j.jddst.2022.103825,liposome,135.1,PBS + BSA,48.0,drug_release/53..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.6493506493506516,47.92207792207792,False
+C_54,C,54,PAPER:6,10.1016/j.jddst.2021.102351,liposome,87.03,RMPI + FCS,24.0,drug_release/54..csv,Digitised author CSV (headerless; originally reported coordinates),6,0.0,23.97868561278863,False
+C_55,C,55,PAPER:7,10.1016/j.jddst.2023.104255,liposome,87.18,dextrose  + FBS,24.0,drug_release/55..csv,Digitised author CSV (headerless; originally reported coordinates),6,1.0226364846870837,24.03195739014648,True
+C_56,C,56,PAPER:8,10.1016/j.ijpharm.2020.119926,liposome,143.0,PBS,144.0,drug_release/56..csv,Digitised author CSV (headerless; originally reported coordinates),6,-0.0451998244609228,47.9819343513608,True
+C_57,C,57,PAPER:8,10.1016/j.ijpharm.2020.119926,liposome,183.0,PBS,144.0,drug_release/57..csv,Digitised author CSV (headerless; originally reported coordinates),6,-0.092235670391604,47.98854792011916,True
+C_58,C,58,PAPER:9,10.1208/s12248-016-9958-2,liposome,86.2,HP-CD AMNS,24.0,drug_release/58..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0858286935851824,23.993491058181643,False
+C_59,C,59,PAPER:9,10.1208/s12248-016-9958-2,liposome,86.2,HP-CD AMNS,24.0,drug_release/59..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0428186270599679,23.938356492190863,True
+C_5,C,5,PAPER:3,10.1016/j.nano.2015.06.007,liposome,84.4,Ammonium Sulfate + NaCl + Histidine,48.0,drug_release/5..csv,Digitised author CSV (headerless; originally reported coordinates),5,-0.1354401805869116,48.05888204461109,True
+C_60,C,60,PAPER:9,10.1208/s12248-016-9958-2,liposome,86.2,HP-CD AMNS,24.0,drug_release/60..csv,Digitised author CSV (headerless; originally reported coordinates),25,-0.0003828789304911,23.94429111561349,True
+C_61,C,61,PAPER:9,10.1208/s12248-016-9958-2,liposome,86.2,HP-CD,24.0,drug_release/61..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.127991130547258,24.080687382587534,True
+C_62,C,62,PAPER:9,10.1208/s12248-016-9958-2,liposome,86.2,y-CD,24.0,drug_release/62..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0216192910597161,24.088571340580824,True
+C_68,C,68,PAPER:9,10.1208/s12248-016-9958-2,liposome,91.0,0 NH4HCO3,24.0,drug_release/68..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.036988494460691,23.951330928341196,True
+C_69,C,69,PAPER:9,10.1208/s12248-016-9958-2,liposome,91.0,25 NH4HCO3,24.0,drug_release/69..csv,Digitised author CSV (headerless; originally reported coordinates),25,-0.0441607787051467,24.130381881443856,True
+C_6,C,6,PAPER:3,10.1016/j.nano.2015.06.007,liposome,84.4,Ammonium Sulfate + NaCl + Histidine,48.0,drug_release/6..csv,Digitised author CSV (headerless; originally reported coordinates),5,0.0011477981405647,48.06978612694648,True
+C_70,C,70,PAPER:9,10.1208/s12248-016-9958-2,liposome,91.0,50 NH4HCO3,24.0,drug_release/70..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.036988494460691,23.939957734753555,True
+C_71,C,71,PAPER:9,10.1208/s12248-016-9958-2,liposome,91.0,100 NH4HCO3,24.0,drug_release/71..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0163937925587553,24.00829935748287,True
+C_72,C,72,PAPER:9,10.1208/s12248-016-9958-2,liposome,91.0,HP-CD NH4HCO3 AMNS,24.0,drug_release/72..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0421859926450149,24.023385082580383,True
+C_73,C,73,PAPER:9,10.1208/s12248-016-9958-2,liposome,79.4,HP-CD NH4HCO3 AMNS,24.0,drug_release/73..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0414896626426211,23.98584128995133,True
+C_74,C,74,PAPER:9,10.1208/s12248-016-9958-2,liposome,87.0,HP-CD NH4HCO3 AMNS,24.0,drug_release/74..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0006963300023938,24.084836205291623,True
+C_75,C,75,PAPER:9,10.1208/s12248-016-9958-2,liposome,84.2,HP-CD NH4HCO3 AMNS,24.0,drug_release/75..csv,Digitised author CSV (headerless; originally reported coordinates),25,-0.1219157779190851,24.080426115276463,True
+C_76,C,76,PAPER:9,10.1208/s12248-016-9958-2,liposome,91.0,HP-CD NH4HCO3 AMNS,24.0,drug_release/76..csv,Digitised author CSV (headerless; originally reported coordinates),25,-0.0428562345011762,24.008838303554384,True
+C_77,C,77,PAPER:9,10.1208/s12248-016-9958-2,liposome,86.2,HP-CD NH4HCO3 AMNS,24.0,drug_release/77..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0862211483436121,23.87283016468493,True
+C_78,C,78,PAPER:9,10.1208/s12248-016-9958-2,liposome,87.0,HP-CD NH4HCO3 AMNS,24.0,drug_release/78..csv,Digitised author CSV (headerless; originally reported coordinates),25,0.0428562345011762,23.998219622305584,True
+C_79,C,79,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,86.0,HP-CD NH4CO3 MES,24.0,drug_release/79..csv,Digitised author CSV (headerless; originally reported coordinates),8,-0.0602409638554224,23.915662650602407,True
+C_7,C,7,PAPER:3,10.1016/j.nano.2015.06.007,liposome,97.5,Ammonium Sulfate + NaCl + Histidine,48.0,drug_release/7..csv,Digitised author CSV (headerless; originally reported coordinates),4,0.0624120131393715,24.14265603003285,False
+C_80,C,80,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,91.0,HP-CD NH4CO3 MES,24.0,drug_release/80..csv,Digitised author CSV (headerless; originally reported coordinates),8,-0.0602409638554224,23.97590361445783,True
+C_81,C,81,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,111.0,HP-CD NH4CO3 MES,24.0,drug_release/81..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.1210653753026633,23.97094430992737,True
+C_82,C,82,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,87.0,HP-CD NH4CO3 MES,24.0,drug_release/82..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.0605326876513316,23.97094430992737,False
+C_83,C,83,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,99.0,NH42SO4,48.0,drug_release/83..csv,Digitised author CSV (headerless; originally reported coordinates),11,-0.0951963964681148,48.62263750406325,True
+C_84,C,84,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,101.0,NH42SO4,48.0,drug_release/84..csv,Digitised author CSV (headerless; originally reported coordinates),11,-0.0991767336026701,48.65497774328153,True
+C_85,C,85,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,92.0,NH42SO4,48.0,drug_release/85..csv,Digitised author CSV (headerless; originally reported coordinates),12,-0.1744714443980051,48.66111409636396,True
+C_86,C,86,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,111.0,HP-CD NH4CO3 MES,24.0,drug_release/86..csv,Digitised author CSV (headerless; originally reported coordinates),8,-0.0608910777337783,24.002190546947404,True
+C_87,C,87,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,93.0,HP-CD NH4CO3 MES,24.0,drug_release/87..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.0003829627530427,23.989935738850043,True
+C_88,C,88,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,88.0,HP-CD NH4CO3 MES,24.0,drug_release/88..csv,Digitised author CSV (headerless; originally reported coordinates),8,-0.1834391587074231,23.989935738850043,True
+C_89,C,89,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,99.0,NH42SO4,48.0,drug_release/89..csv,Digitised author CSV (headerless; originally reported coordinates),11,0.1507159005275049,48.04069329314244,True
+C_8,C,8,PAPER:3,10.1016/j.nano.2015.06.007,liposome,97.5,NaCl + Histidine,48.0,drug_release/8..csv,Digitised author CSV (headerless; originally reported coordinates),4,0.0009385265133738,24.05208822149225,True
+C_90,C,90,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,87.0,NH42SO4,48.0,drug_release/90..csv,Digitised author CSV (headerless; originally reported coordinates),11,0.1507159005275049,48.07837226827431,True
+C_91,C,91,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,101.0,NH42SO4,48.0,drug_release/91..csv,Digitised author CSV (headerless; originally reported coordinates),11,0.1507159005275049,48.00301431801056,True
+C_92,C,92,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,101.0,NH42SO4,48.0,drug_release/92..csv,Digitised author CSV (headerless; originally reported coordinates),11,0.0753579502637524,48.04069329314243,True
+C_93,C,93,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,111.0,PBS,8.0,drug_release/93..csv,Digitised author CSV (headerless; originally reported coordinates),8,-0.0078787607480692,7.985206662511494,True
+C_94,C,94,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,87.0,PBS,8.0,drug_release/94..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.0127272289007267,8.005096401183192,True
+C_95,C,95,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,93.0,PBS,8.0,drug_release/95..csv,Digitised author CSV (headerless; originally reported coordinates),8,-0.0074379909160091,7.994573021442763,True
+C_96,C,96,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,111.0,PBS + human serum,8.0,drug_release/96..csv,Digitised author CSV (headerless; originally reported coordinates),8,-0.036975440986902,7.995137622644782,True
+C_97,C,97,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,87.0,PBS + human serum,8.0,drug_release/97..csv,Digitised author CSV (headerless; originally reported coordinates),8,0.0190754803935315,7.987470027584639,False
+C_98,C,98,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,118.0,NH42SO4,48.0,drug_release/98..csv,Digitised author CSV (headerless; originally reported coordinates),13,-0.1926820286195294,48.47366898148147,True
+C_99,C,99,PAPER:10,10.1016/j.ijpharm.2020.119566,liposome,99.0,NH42SO4,48.0,drug_release/99..csv,Digitised author CSV (headerless; originally reported coordinates),9,0.1946548821548823,48.4662707807239,True
+C_9,C,9,PAPER:3,10.1016/j.nano.2015.06.007,liposome,84.4,Ammonium Sulfate,48.0,drug_release/9..csv,Digitised author CSV (headerless; originally reported coordinates),4,0.0071640968530779,48.00495975935984,True

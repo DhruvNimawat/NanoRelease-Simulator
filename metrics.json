@@ -1,0 +1,136 @@
+{
+  "protocol": {
+    "k_early": 8,
+    "min_release_span_pp": 15,
+    "min_transition_points": 2,
+    "min_future_valid_points_for_scoring": 2,
+    "prefix_only_eligibility": true,
+    "future_truth_scoring_exclusion_only": true
+  },
+  "integrity": {
+    "profiles": 372,
+    "observations": 4884,
+    "cohorts": {
+      "C": 272,
+      "B": 60,
+      "A": 40
+    },
+    "unique_source_keys": 4884,
+    "observations_linked_to_metadata": true,
+    "source_c_discrepancy": "Published 271 IVR profiles versus 272 source-export IDs; unresolved"
+  },
+  "profiles_inspected": 372,
+  "prefix_eligible": 126,
+  "future_evaluable": 89,
+  "scored_model_profile_pairs": 267,
+  "threshold_status_in_eligible_prefix": {
+    "interval": 75,
+    "right_censored": 50,
+    "left_censored": 1
+  },
+  "doi_groups_in_evaluated_C": 14,
+  "model_metrics": [
+    {
+      "model": "first_order",
+      "profiles": 89,
+      "mean_future_rmse_pp": 12.072438950351888,
+      "median_future_rmse_pp": 9.734801345293835,
+      "mean_future_mae_pp": 11.544915022511915
+    },
+    {
+      "model": "sphere",
+      "profiles": 89,
+      "mean_future_rmse_pp": 13.6570958483794,
+      "median_future_rmse_pp": 13.437189646689445,
+      "mean_future_mae_pp": 13.060260580765764
+    },
+    {
+      "model": "weibull",
+      "profiles": 89,
+      "mean_future_rmse_pp": 6.086921221094729,
+      "median_future_rmse_pp": 4.895054990315353,
+      "mean_future_mae_pp": 5.539798267292127
+    }
+  ],
+  "doi_calibration": [
+    {
+      "model": "first_order",
+      "held_out_groups": 14,
+      "coverage": 0.8571428571428571,
+      "mean_half_width_pp": 42.56655708501944,
+      "median_half_width_pp": 43.34841096278981,
+      "groups_calibrating": 13,
+      "nominal_coverage": 0.8
+    },
+    {
+      "model": "sphere",
+      "held_out_groups": 14,
+      "coverage": 0.8571428571428571,
+      "mean_half_width_pp": 30.951933694727305,
+      "median_half_width_pp": 31.00490744957886,
+      "groups_calibrating": 13,
+      "nominal_coverage": 0.8
+    },
+    {
+      "model": "weibull",
+      "held_out_groups": 14,
+      "coverage": 0.8571428571428571,
+      "mean_half_width_pp": 22.910054077564272,
+      "median_half_width_pp": 23.274912789438275,
+      "groups_calibrating": 13,
+      "nominal_coverage": 0.8
+    }
+  ],
+  "early_cv_selected_mean_future_rmse_pp": 5.9671961716805395,
+  "selective_coverage": [
+    {
+      "fraction_accepted": 0.25,
+      "n_issued": 22,
+      "rmse_pp": 4.674840306762889,
+      "mae_pp": 4.142750964457722,
+      "selection_signal": "within_prefix_cv_rmse_pp"
+    },
+    {
+      "fraction_accepted": 0.5,
+      "n_issued": 44,
+      "rmse_pp": 4.5524854274247,
+      "mae_pp": 4.1102794575651265,
+      "selection_signal": "within_prefix_cv_rmse_pp"
+    },
+    {
+      "fraction_accepted": 0.75,
+      "n_issued": 66,
+      "rmse_pp": 4.790038599944174,
+      "mae_pp": 4.305130258598123,
+      "selection_signal": "within_prefix_cv_rmse_pp"
+    },
+    {
+      "fraction_accepted": 1.0,
+      "n_issued": 89,
+      "rmse_pp": 5.96719617168054,
+      "mae_pp": 5.442259576937459,
+      "selection_signal": "within_prefix_cv_rmse_pp"
+    }
+  ],
+  "bootstrap_C_paper_difference": {
+    "available": true,
+    "source": "DOI-cluster bootstrap C only",
+    "n_profiles": 54,
+    "n_studies": 14,
+    "n_boot": 2000,
+    "mean_difference_pp": -0.10925784676564525,
+    "ci95_lower_pp": -0.6054915094292147,
+    "ci95_upper_pp": 0.47901092800053446,
+    "conclusion": "No statistically clear advantage"
+  },
+  "data_sha256": {
+    "unified_profile_metadata.csv": "09d5e38977b69a471947816f54573270a8e4a93cedac1dfce9bf32ddcbe2b477",
+    "unified_release_observations_with_flags.csv": "f94955da705a3b0f8e1dc16e396b97a8d6d1b6b5d9f4c0d4a1e9fada5b11e1e5"
+  },
+  "interpretation": [
+    "Retrospective internal benchmark on source-linked in-vitro profiles; independent external validation not established.",
+    "Cutoff is prespecified first K observed timepoints; future measurements cannot affect eligibility or model fitting.",
+    "C DOI-held-out calibration uses other papers only; nominal coverage does not guarantee future-study performance.",
+    "Original Cohort C source paper states 271 IVR profiles; unified export has 272 IDs (not reconciled)."
+  ]
+}

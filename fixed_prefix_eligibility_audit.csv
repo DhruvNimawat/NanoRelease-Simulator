@@ -1,0 +1,373 @@
+global_profile_id,cohort,verified_source_group,n_total_for_scoring,n_early,eligible_from_prefix,reason,future_rows_total,future_rows_scoreable,evaluated,early_choice,choice_reason
+A_1,A,,9,8,True,early_eligible_no_scorable_future,1,1,False,weibull,minimum_early_cv_rmse
+A_10,A,,5,5,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_11,A,,5,5,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_12,A,,10,8,True,scored,2,2,True,weibull,minimum_early_cv_rmse
+A_13,A,,11,8,True,scored,3,3,True,weibull,minimum_early_cv_rmse
+A_14,A,,8,8,True,early_eligible_no_scorable_future,0,0,False,weibull,minimum_early_cv_rmse
+A_15,A,,8,8,True,early_eligible_no_scorable_future,0,0,False,weibull,minimum_early_cv_rmse
+A_16,A,,8,8,True,early_eligible_no_scorable_future,0,0,False,weibull,minimum_early_cv_rmse
+A_17,A,,8,8,True,early_eligible_no_scorable_future,0,0,False,weibull,minimum_early_cv_rmse
+A_18,A,,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_19,A,,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_2,A,,9,8,True,early_eligible_no_scorable_future,1,1,False,weibull,minimum_early_cv_rmse
+A_20,A,,14,8,True,scored,6,6,True,weibull,minimum_early_cv_rmse
+A_21,A,,14,8,False,insufficient_early_release_span,6,0,False,none,not_eligible
+A_22,A,,14,8,False,insufficient_early_release_span,6,0,False,none,not_eligible
+A_23,A,,14,8,True,scored,6,6,True,sphere,minimum_early_cv_rmse
+A_24,A,,14,8,True,scored,6,6,True,weibull,minimum_early_cv_rmse
+A_25,A,,14,8,True,scored,6,6,True,weibull,minimum_early_cv_rmse
+A_26,A,,9,8,True,early_eligible_no_scorable_future,1,1,False,weibull,minimum_early_cv_rmse
+A_27,A,,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_28,A,,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_29,A,,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_3,A,,12,8,True,scored,4,4,True,weibull,minimum_early_cv_rmse
+A_30,A,,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_31,A,,8,8,True,early_eligible_no_scorable_future,0,0,False,weibull,minimum_early_cv_rmse
+A_32,A,,8,8,True,early_eligible_no_scorable_future,0,0,False,weibull,minimum_early_cv_rmse
+A_33,A,,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_34,A,,9,8,True,early_eligible_no_scorable_future,1,1,False,sphere,minimum_early_cv_rmse
+A_35,A,,8,8,True,early_eligible_no_scorable_future,0,0,False,first_order,minimum_early_cv_rmse
+A_36,A,,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_37,A,,4,4,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_38,A,,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_39,A,,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_4,A,,5,5,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_40,A,,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_5,A,,5,5,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_6,A,,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_7,A,,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_8,A,,3,3,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+A_9,A,,3,3,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+B_B001,B,,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+B_B002,B,,13,8,True,scored,5,5,True,weibull,minimum_early_cv_rmse
+B_B003,B,,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+B_B004,B,,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+B_B005,B,,8,8,True,early_eligible_no_scorable_future,0,0,False,sphere,minimum_early_cv_rmse
+B_B006,B,,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+B_B007,B,,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+B_B008,B,,15,8,True,scored,7,7,True,weibull,minimum_early_cv_rmse
+B_B009,B,,15,8,False,flagged_early_measurement;decreasing_early_measurement,7,0,False,none,not_eligible
+B_B010,B,,10,8,True,scored,2,2,True,sphere,minimum_early_cv_rmse
+B_B011,B,,12,8,True,scored,4,3,True,weibull,minimum_early_cv_rmse
+B_B012,B,,12,8,True,scored,4,4,True,weibull,minimum_early_cv_rmse
+B_B013,B,,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+B_B014,B,,12,8,True,scored,4,4,True,weibull,minimum_early_cv_rmse
+B_B015,B,,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+B_B016,B,,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+B_B017,B,,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+B_B018,B,,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+B_B019,B,,25,8,True,scored,17,17,True,weibull,minimum_early_cv_rmse
+B_B020,B,,10,8,True,scored,2,2,True,first_order,minimum_early_cv_rmse
+B_B021,B,,16,8,True,scored,8,8,True,weibull,minimum_early_cv_rmse
+B_B022,B,,5,5,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+B_B023,B,,8,8,True,early_eligible_no_scorable_future,0,0,False,weibull,minimum_early_cv_rmse
+B_B024,B,,8,8,True,early_eligible_no_scorable_future,0,0,False,weibull,minimum_early_cv_rmse
+B_B025,B,,10,8,True,scored,2,2,True,first_order,minimum_early_cv_rmse
+B_B026,B,,10,8,True,scored,2,2,True,weibull,minimum_early_cv_rmse
+B_B027,B,,18,8,True,scored,10,10,True,sphere,minimum_early_cv_rmse
+B_B028,B,,11,8,True,scored,3,3,True,sphere,minimum_early_cv_rmse
+B_B029,B,,11,8,True,scored,3,3,True,first_order,minimum_early_cv_rmse
+B_B030,B,,11,8,True,scored,3,3,True,weibull,minimum_early_cv_rmse
+B_B031,B,,12,8,True,scored,4,4,True,sphere,minimum_early_cv_rmse
+B_B032,B,,14,8,True,scored,6,6,True,weibull,minimum_early_cv_rmse
+B_B033,B,,8,8,True,early_eligible_no_scorable_future,0,0,False,weibull,minimum_early_cv_rmse
+B_B034,B,,8,8,True,early_eligible_no_scorable_future,0,0,False,weibull,minimum_early_cv_rmse
+B_B035,B,,13,8,True,scored,5,5,True,sphere,minimum_early_cv_rmse
+B_B036,B,,8,8,True,early_eligible_no_scorable_future,0,0,False,weibull,minimum_early_cv_rmse
+B_B037,B,,8,8,True,early_eligible_no_scorable_future,0,0,False,weibull,minimum_early_cv_rmse
+B_B038,B,,8,8,True,early_eligible_no_scorable_future,0,0,False,first_order,minimum_early_cv_rmse
+B_B039,B,,11,8,True,scored,3,3,True,sphere,minimum_early_cv_rmse
+B_B040,B,,9,8,True,early_eligible_no_scorable_future,1,1,False,weibull,minimum_early_cv_rmse
+B_B041,B,,12,8,True,scored,4,4,True,weibull,minimum_early_cv_rmse
+B_B042,B,,9,8,True,early_eligible_no_scorable_future,1,1,False,first_order,minimum_early_cv_rmse
+B_B043,B,,15,8,True,scored,7,7,True,first_order,minimum_early_cv_rmse
+B_B044,B,,11,8,True,scored,3,3,True,weibull,minimum_early_cv_rmse
+B_B045,B,,18,8,True,scored,10,10,True,sphere,minimum_early_cv_rmse
+B_B046,B,,9,8,True,early_eligible_no_scorable_future,1,1,False,weibull,minimum_early_cv_rmse
+B_B047,B,,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+B_B048,B,,16,8,True,scored,8,8,True,weibull,minimum_early_cv_rmse
+B_B049,B,,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+B_B050,B,,8,8,True,early_eligible_no_scorable_future,0,0,False,first_order,minimum_early_cv_rmse
+B_B051,B,,8,8,True,early_eligible_no_scorable_future,0,0,False,first_order,minimum_early_cv_rmse
+B_B052,B,,12,8,True,scored,4,4,True,weibull,minimum_early_cv_rmse
+B_B053,B,,16,8,True,scored,8,8,True,weibull,minimum_early_cv_rmse
+B_B054,B,,5,5,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+B_B055,B,,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+B_B056,B,,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+B_B057,B,,12,8,True,scored,4,4,True,sphere,minimum_early_cv_rmse
+B_B058,B,,12,8,True,scored,4,4,True,weibull,minimum_early_cv_rmse
+B_B059,B,,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+B_B060,B,,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_1,C,C|doi:10.1016/j.ijpharm.2016.06.117,10,8,False,flagged_early_measurement;decreasing_early_measurement,2,0,False,none,not_eligible
+C_10,C,C|doi:10.1016/j.nano.2015.06.007,4,4,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_100,C,C|doi:10.1016/j.ijpharm.2020.119566,11,8,True,scored,3,2,True,weibull,minimum_early_cv_rmse
+C_101,C,C|doi:10.1016/j.ejpb.2020.09.008,25,8,True,scored,17,16,True,weibull,minimum_early_cv_rmse
+C_102,C,C|doi:10.1016/j.ejpb.2020.09.008,25,8,True,scored,17,16,True,weibull,minimum_early_cv_rmse
+C_103,C,C|doi:10.1016/j.ejpb.2020.09.008,25,8,True,scored,17,16,True,first_order,minimum_early_cv_rmse
+C_104,C,C|doi:10.1016/j.ejpb.2020.09.008,25,8,True,scored,17,10,True,sphere,minimum_early_cv_rmse
+C_105,C,C|doi:10.1016/j.ejpb.2020.09.008,25,8,True,scored,17,16,True,weibull,minimum_early_cv_rmse
+C_106,C,C|doi:10.1016/j.ejpb.2018.11.010,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_107,C,C|doi:10.1016/j.ejpb.2018.11.010,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_108,C,C|doi:10.1016/j.ejpb.2018.11.010,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_109,C,C|doi:10.1016/j.ejpb.2018.11.010,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_11,C,C|doi:10.1016/j.nano.2015.06.007,4,4,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_110,C,C|doi:10.1016/j.ejpb.2018.11.010,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_111,C,C|doi:10.1016/j.ejpb.2018.11.010,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_112,C,C|doi:10.1016/j.ejpb.2018.11.010,25,8,False,Negative times were detected; verify your time units and source.;Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,17,0,False,none,not_eligible
+C_113,C,C|doi:10.1016/j.ejpb.2018.11.010,25,8,True,scored,17,16,True,weibull,minimum_early_cv_rmse
+C_114,C,C|doi:10.1016/j.ejpb.2018.11.010,25,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,17,0,False,none,not_eligible
+C_115,C,C|doi:10.1016/j.ejpb.2018.11.010,25,8,True,scored,17,16,True,weibull,minimum_early_cv_rmse
+C_116,C,C|doi:10.1016/j.ejpb.2018.11.010,25,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,17,0,False,none,not_eligible
+C_117,C,C|doi:10.1016/j.ejpb.2018.11.010,25,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,17,0,False,none,not_eligible
+C_118,C,C|doi:10.1016/j.ejpb.2018.11.010,25,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,17,0,False,none,not_eligible
+C_119,C,C|doi:10.1016/j.ejpb.2018.11.010,25,8,True,scored,17,16,True,weibull,minimum_early_cv_rmse
+C_12,C,C|doi:10.1016/j.nano.2015.06.007,4,4,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_120,C,C|doi:10.1016/j.ejpb.2018.11.010,25,8,True,scored,17,16,True,sphere,minimum_early_cv_rmse
+C_121,C,C|doi:10.1016/j.ejpb.2018.11.010,25,8,True,scored,17,16,True,weibull,minimum_early_cv_rmse
+C_122,C,C|doi:10.1016/j.ejpb.2018.11.010,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_123,C,C|doi:10.1016/j.ejpb.2018.11.010,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_124,C,C|doi:10.1016/j.ejpb.2018.11.010,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_125,C,C|doi:10.1016/j.ejpb.2018.11.010,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_126,C,C|doi:10.1016/j.ajps.2022.04.007,15,8,False,insufficient_early_release_span;insufficient_early_transition_points,7,0,False,none,not_eligible
+C_127,C,C|doi:10.1016/j.ejpb.2020.03.001,11,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,3,0,False,none,not_eligible
+C_13,C,C|doi:10.1016/j.nano.2015.06.007,5,5,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_131,C,C|doi:10.1016/j.ejpb.2020.03.001,11,8,True,scored,3,2,True,weibull,minimum_early_cv_rmse
+C_132,C,C|doi:10.1016/j.ejpb.2020.03.001,11,8,True,scored,3,3,True,weibull,minimum_early_cv_rmse
+C_133,C,C|doi:10.1016/j.ejpb.2020.03.001,11,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,3,0,False,none,not_eligible
+C_134,C,C|doi:10.1016/j.ejpb.2020.03.001,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_135,C,C|doi:10.1016/j.ejpb.2020.03.001,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_136,C,C|doi:10.1016/j.ejpb.2020.03.001,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_137,C,C|doi:10.1016/j.ejpb.2020.03.001,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_138,C,C|doi:10.1016/j.ejpb.2020.03.001,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_139,C,C|doi:10.1016/j.ejpb.2020.03.001,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_14,C,C|doi:10.1016/j.nano.2015.06.007,5,5,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_140,C,C|doi:10.1016/j.ejpb.2020.03.001,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_141,C,C|doi:10.1016/j.ejpb.2020.03.001,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_15,C,C|doi:10.1016/j.nano.2015.06.007,5,5,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_16,C,C|doi:10.1016/j.nano.2015.06.007,5,5,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_17,C,C|doi:10.1016/j.nano.2015.06.007,5,5,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_173,C,C|doi:10.1016/j.colsurfa.2021.126166,9,8,True,early_eligible_no_scorable_future,1,1,False,weibull,minimum_early_cv_rmse
+C_174,C,C|doi:10.1016/j.colsurfa.2021.126166,9,8,True,early_eligible_no_scorable_future,1,1,False,weibull,minimum_early_cv_rmse
+C_175,C,C|doi:10.1016/j.bbamem.2007.05.021,29,8,True,scored,21,21,True,weibull,minimum_early_cv_rmse
+C_176,C,C|doi:10.1016/j.bbamem.2007.05.021,29,8,True,scored,21,21,True,sphere,minimum_early_cv_rmse
+C_177,C,C|doi:10.1016/j.bbamem.2007.05.021,27,8,False,insufficient_early_release_span;insufficient_early_transition_points,19,0,False,none,not_eligible
+C_178,C,C|doi:10.1016/j.bbamem.2007.05.021,27,8,False,insufficient_early_release_span;insufficient_early_transition_points,19,0,False,none,not_eligible
+C_179,C,C|doi:10.1016/j.bbamem.2007.05.021,28,8,False,insufficient_early_release_span;insufficient_early_transition_points,20,0,False,none,not_eligible
+C_18,C,C|doi:10.1016/j.nano.2015.06.007,5,5,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_180,C,C|doi:10.1016/j.bbamem.2007.05.021,25,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,17,0,False,none,not_eligible
+C_181,C,C|doi:10.1016/j.bbamem.2007.05.021,22,8,False,flagged_early_measurement;decreasing_early_measurement,14,0,False,none,not_eligible
+C_182,C,C|doi:10.1016/j.bbamem.2007.05.021,23,8,False,flagged_early_measurement;decreasing_early_measurement,15,0,False,none,not_eligible
+C_183,C,C|doi:10.1016/j.bbamem.2007.05.021,23,8,False,insufficient_early_release_span,15,0,False,none,not_eligible
+C_184,C,C|doi:10.1016/j.bbamem.2007.05.021,23,8,True,scored,15,15,True,weibull,minimum_early_cv_rmse
+C_185,C,C|doi:10.1016/j.bbamem.2007.05.021,24,8,True,scored,16,16,True,weibull,minimum_early_cv_rmse
+C_186,C,C|doi:10.1016/j.bbamem.2007.05.021,11,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,3,0,False,none,not_eligible
+C_187,C,C|doi:10.1016/j.bbamem.2007.05.021,21,8,False,flagged_early_measurement;decreasing_early_measurement,13,0,False,none,not_eligible
+C_188,C,C|doi:10.1016/j.bbamem.2007.05.021,23,8,False,flagged_early_measurement;decreasing_early_measurement,15,0,False,none,not_eligible
+C_189,C,C|doi:10.1016/j.bbamem.2007.05.021,23,8,True,scored,15,13,True,weibull,minimum_early_cv_rmse
+C_19,C,C|doi:10.1016/j.nano.2015.06.007,5,5,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_190,C,C|doi:10.1016/j.bbamem.2007.05.021,23,8,True,scored,15,6,True,sphere,minimum_early_cv_rmse
+C_191,C,C|doi:10.1016/j.bbamem.2007.05.021,24,8,True,early_eligible_no_scorable_future,16,1,False,sphere,minimum_early_cv_rmse
+C_192,C,C|doi:10.1016/j.jconrel.2007.10.009,10,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,2,0,False,none,not_eligible
+C_193,C,C|doi:10.1016/j.jconrel.2007.10.009,10,8,False,insufficient_early_release_span;insufficient_early_transition_points,2,0,False,none,not_eligible
+C_194,C,C|doi:10.1016/j.jconrel.2007.10.009,10,8,True,early_eligible_no_scorable_future,2,1,False,first_order,minimum_early_cv_rmse
+C_195,C,C|doi:10.1016/j.jconrel.2007.10.009,10,8,False,insufficient_early_release_span;insufficient_early_transition_points,2,0,False,none,not_eligible
+C_196,C,C|doi:10.1016/j.jconrel.2007.10.009,10,8,True,early_eligible_no_scorable_future,2,1,False,first_order,minimum_early_cv_rmse
+C_197,C,C|doi:10.1016/j.jconrel.2007.10.009,29,8,False,insufficient_early_release_span,21,0,False,none,not_eligible
+C_198,C,C|doi:10.1016/j.jconrel.2007.10.009,30,8,True,scored,22,15,True,weibull,minimum_early_cv_rmse
+C_199,C,C|doi:10.1016/j.jconrel.2007.10.009,30,8,False,flagged_early_measurement;decreasing_early_measurement,22,0,False,none,not_eligible
+C_2,C,C|doi:10.1016/j.ijpharm.2016.06.117,9,8,False,flagged_early_measurement;decreasing_early_measurement,1,0,False,none,not_eligible
+C_20,C,C|doi:10.1016/j.nano.2015.06.007,5,5,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_200,C,C|doi:10.1016/j.jconrel.2007.10.009,30,8,False,flagged_early_measurement;decreasing_early_measurement,22,0,False,none,not_eligible
+C_201,C,C|doi:10.1016/0378-5173(92)90015-t,13,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,5,0,False,none,not_eligible
+C_202,C,C|doi:10.1016/0378-5173(92)90015-t,14,8,True,early_eligible_no_scorable_future,6,0,False,sphere,minimum_early_cv_rmse
+C_203,C,C|doi:10.1016/0378-5173(92)90015-t,15,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,7,0,False,none,not_eligible
+C_204,C,C|doi:10.1016/0378-5173(92)90015-t,15,8,True,scored,7,2,True,weibull,minimum_early_cv_rmse
+C_205,C,C|doi:10.1016/0378-5173(92)90015-t,14,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,6,0,False,none,not_eligible
+C_206,C,C|doi:10.1016/0378-5173(92)90015-t,12,8,True,scored,4,3,True,weibull,minimum_early_cv_rmse
+C_207,C,C|doi:10.1016/0378-5173(92)90015-t,10,8,False,flagged_early_measurement;decreasing_early_measurement,2,0,False,none,not_eligible
+C_208,C,C|doi:10.1016/0378-5173(92)90015-t,13,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,5,0,False,none,not_eligible
+C_209,C,C|doi:10.1016/0378-5173(92)90015-t,13,8,False,flagged_early_measurement;decreasing_early_measurement,5,0,False,none,not_eligible
+C_21,C,C|doi:10.1016/j.jconrel.2020.09.032,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_210,C,C|doi:10.1016/0378-5173(92)90015-t,12,8,True,scored,4,3,True,weibull,minimum_early_cv_rmse
+C_211,C,C|doi:10.1016/0378-5173(92)90015-t,15,8,False,Negative times were detected; verify your time units and source.;Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,7,0,False,none,not_eligible
+C_212,C,C|doi:10.1016/0378-5173(92)90015-t,14,8,False,Negative times were detected; verify your time units and source.;Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,6,0,False,none,not_eligible
+C_213,C,C|doi:10.1016/0378-5173(92)90015-t,12,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,4,0,False,none,not_eligible
+C_214,C,C|doi:10.1016/0378-5173(92)90015-t,12,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,4,0,False,none,not_eligible
+C_215,C,C|doi:10.1016/0378-5173(92)90015-t,13,8,True,early_eligible_no_scorable_future,5,1,False,weibull,minimum_early_cv_rmse
+C_216,C,C|doi:10.1016/0378-5173(92)90015-t,11,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,3,0,False,none,not_eligible
+C_217,C,C|doi:10.1016/0378-5173(92)90015-t,13,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,5,0,False,none,not_eligible
+C_218,C,C|doi:10.1016/0378-5173(92)90015-t,12,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,4,0,False,none,not_eligible
+C_219,C,C|doi:10.1016/0378-5173(92)90015-t,12,8,False,flagged_early_measurement;decreasing_early_measurement,4,0,False,none,not_eligible
+C_22,C,C|doi:10.1016/j.jconrel.2020.09.032,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_220,C,C|doi:10.1016/0378-5173(92)90015-t,11,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,3,0,False,none,not_eligible
+C_221,C,C|doi:10.1016/s0378-5173(97)00264-0,18,8,True,scored,10,10,True,first_order,minimum_early_cv_rmse
+C_222,C,C|doi:10.1016/s0378-5173(97)00264-0,18,8,True,scored,10,10,True,first_order,minimum_early_cv_rmse
+C_223,C,C|doi:10.1016/s0378-5173(97)00264-0,18,8,True,scored,10,10,True,first_order,minimum_early_cv_rmse
+C_224,C,C|doi:10.1016/s0378-5173(97)00264-0,18,8,True,scored,10,10,True,first_order,minimum_early_cv_rmse
+C_225,C,C|doi:10.1016/s0378-5173(97)00264-0,17,8,True,scored,9,8,True,weibull,minimum_early_cv_rmse
+C_226,C,C|doi:10.1016/j.jconrel.2018.12.029,4,4,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_227,C,C|doi:10.1016/j.jconrel.2018.12.029,4,4,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_228,C,C|doi:10.1016/j.jconrel.2018.12.029,4,4,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_229,C,C|doi:10.1016/j.jconrel.2018.12.029,4,4,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_23,C,C|doi:10.1016/j.jconrel.2020.09.032,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_230,C,C|doi:10.1016/j.jconrel.2018.12.029,8,8,False,flagged_early_measurement,0,0,False,none,not_eligible
+C_231,C,C|doi:10.1016/j.jconrel.2018.12.029,8,8,False,flagged_early_measurement,0,0,False,none,not_eligible
+C_232,C,C|doi:10.1016/j.jconrel.2018.12.029,8,8,False,flagged_early_measurement,0,0,False,none,not_eligible
+C_233,C,C|doi:10.1016/j.jconrel.2018.12.029,8,8,False,flagged_early_measurement,0,0,False,none,not_eligible
+C_234,C,C|doi:10.1016/j.jconrel.2018.12.029,73,8,False,insufficient_early_release_span;insufficient_early_transition_points,65,0,False,none,not_eligible
+C_235,C,C|doi:10.1016/j.jconrel.2018.12.029,62,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,54,0,False,none,not_eligible
+C_236,C,C|doi:10.1016/j.jconrel.2018.12.029,66,8,False,insufficient_early_release_span;insufficient_early_transition_points,58,0,False,none,not_eligible
+C_237,C,C|doi:10.1016/j.jconrel.2018.12.029,64,8,False,insufficient_early_release_span;insufficient_early_transition_points,56,0,False,none,not_eligible
+C_238,C,C|doi:10.1016/j.jconrel.2018.12.029,70,8,False,insufficient_early_release_span,62,0,False,none,not_eligible
+C_239,C,C|doi:10.1016/j.jconrel.2018.12.029,64,8,False,insufficient_early_release_span;insufficient_early_transition_points,56,0,False,none,not_eligible
+C_24,C,C|doi:10.1016/j.jconrel.2020.09.032,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_240,C,C|doi:10.1016/j.jconrel.2018.12.029,49,8,False,insufficient_early_release_span,41,0,False,none,not_eligible
+C_241,C,C|doi:10.1016/j.jconrel.2018.12.029,44,8,False,insufficient_early_release_span;insufficient_early_transition_points,36,0,False,none,not_eligible
+C_242,C,C|doi:10.1016/j.jconrel.2018.12.029,81,8,False,flagged_early_measurement;decreasing_early_measurement,73,0,False,none,not_eligible
+C_243,C,C|doi:10.1016/j.jconrel.2018.12.029,78,8,False,insufficient_early_release_span;insufficient_early_transition_points,70,0,False,none,not_eligible
+C_244,C,C|doi:10.1016/j.jconrel.2018.12.029,71,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,63,0,False,none,not_eligible
+C_245,C,C|doi:10.1016/j.jconrel.2018.12.029,79,8,False,insufficient_early_release_span;insufficient_early_transition_points,71,0,False,none,not_eligible
+C_25,C,C|doi:10.1016/j.jconrel.2020.09.032,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_250,C,C|doi:10.1016/j.molliq.2021.115405,12,8,True,scored,4,4,True,weibull,minimum_early_cv_rmse
+C_251,C,C|doi:10.1016/j.molliq.2021.115405,12,8,False,Negative times were detected; verify your time units and source.;Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,4,0,False,none,not_eligible
+C_252,C,C|doi:10.1016/j.molliq.2021.115405,12,8,True,scored,4,4,True,weibull,minimum_early_cv_rmse
+C_253,C,C|doi:10.1016/j.molliq.2021.115405,11,8,True,scored,3,2,True,first_order,minimum_early_cv_rmse
+C_254,C,C|doi:10.1016/j.molliq.2021.115405,12,8,False,Negative times were detected; verify your time units and source.;Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,4,0,False,none,not_eligible
+C_255,C,C|doi:10.1016/j.molliq.2021.115405,12,8,True,scored,4,4,True,weibull,minimum_early_cv_rmse
+C_256,C,C|doi:10.1016/j.molliq.2021.115405,12,8,True,scored,4,4,True,weibull,minimum_early_cv_rmse
+C_257,C,C|doi:10.1016/j.molliq.2021.115405,12,8,True,scored,4,4,True,first_order,minimum_early_cv_rmse
+C_258,C,C|doi:10.1016/j.molliq.2021.115405,12,8,True,scored,4,3,True,weibull,minimum_early_cv_rmse
+C_259,C,C|doi:10.1016/j.molliq.2021.115405,12,8,True,scored,4,3,True,weibull,minimum_early_cv_rmse
+C_26,C,C|doi:10.1016/j.jconrel.2020.09.032,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_260,C,C|doi:10.1016/j.molliq.2021.115405,12,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,4,0,False,none,not_eligible
+C_261,C,C|doi:10.1016/j.molliq.2021.115405,12,8,True,scored,4,3,True,first_order,minimum_early_cv_rmse
+C_262,C,C|doi:10.1016/j.molliq.2021.115405,12,8,True,scored,4,3,True,weibull,minimum_early_cv_rmse
+C_263,C,C|doi:10.1016/j.molliq.2021.115405,12,8,True,scored,4,3,True,weibull,minimum_early_cv_rmse
+C_264,C,C|doi:10.1016/j.molliq.2021.115405,12,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,4,0,False,none,not_eligible
+C_265,C,C|doi:10.1016/j.molliq.2021.115405,12,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,4,0,False,none,not_eligible
+C_267,C,C|doi:10.2147/ijn.s109547,9,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,1,0,False,none,not_eligible
+C_268,C,C|doi:10.2147/ijn.s109547,10,8,True,scored,2,2,True,weibull,minimum_early_cv_rmse
+C_269,C,C|doi:10.2147/ijn.s109547,10,8,False,Negative times were detected; verify your time units and source.;Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,2,0,False,none,not_eligible
+C_27,C,C|doi:10.1016/j.jconrel.2020.09.032,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_270,C,C|doi:10.2147/ijn.s109547,10,8,False,flagged_early_measurement;decreasing_early_measurement,2,0,False,none,not_eligible
+C_271,C,C|doi:10.1016/j.ijpharm.2023.123710,9,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,1,0,False,none,not_eligible
+C_272,C,C|doi:10.1016/j.ijpharm.2023.123710,9,8,True,early_eligible_no_scorable_future,1,0,False,sphere,minimum_early_cv_rmse
+C_273,C,C|doi:10.1016/j.ejpb.2021.08.013,10,8,False,insufficient_early_release_span;insufficient_early_transition_points,2,0,False,none,not_eligible
+C_274,C,C|doi:10.1016/j.ejpb.2021.08.013,10,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,2,0,False,none,not_eligible
+C_275,C,C|doi:10.1016/j.ejpb.2021.08.013,9,8,False,insufficient_early_release_span;insufficient_early_transition_points,1,0,False,none,not_eligible
+C_276,C,C|doi:10.1016/j.ejpb.2021.08.013,9,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,1,0,False,none,not_eligible
+C_277,C,C|doi:10.1016/j.ejpb.2021.08.013,8,8,False,insufficient_early_release_span;insufficient_early_transition_points,0,0,False,none,not_eligible
+C_278,C,C|doi:10.1016/j.ejpb.2021.08.013,8,8,False,flagged_early_measurement,0,0,False,none,not_eligible
+C_279,C,C|doi:10.1016/j.ejpb.2021.08.013,8,8,False,insufficient_early_release_span;insufficient_early_transition_points,0,0,False,none,not_eligible
+C_28,C,C|doi:10.1016/j.jconrel.2020.09.032,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_280,C,C|doi:10.1208/s12249-017-0877-z,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_281,C,C|doi:10.1208/s12249-017-0877-z,8,8,False,flagged_early_measurement;decreasing_early_measurement,0,0,False,none,not_eligible
+C_282,C,C|doi:10.1021/acs.molpharmaceut.1c00820,9,8,True,early_eligible_no_scorable_future,1,0,False,weibull,minimum_early_cv_rmse
+C_283,C,C|doi:10.2147/ijn.s339979,9,8,True,early_eligible_no_scorable_future,1,0,False,weibull,minimum_early_cv_rmse
+C_284,C,C|doi:10.1016/j.jconrel.2024.06.025,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_285,C,C|doi:10.1016/j.jconrel.2024.06.025,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_286,C,C|doi:10.1016/j.jconrel.2024.06.025,8,8,False,flagged_early_measurement,0,0,False,none,not_eligible
+C_287,C,C|doi:10.1016/j.jconrel.2024.06.025,8,8,False,flagged_early_measurement,0,0,False,none,not_eligible
+C_288,C,C|doi:10.1016/j.jconrel.2024.06.025,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_289,C,C|doi:10.1016/j.jconrel.2024.06.025,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_29,C,C|doi:10.1016/j.jconrel.2020.09.032,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_290,C,C|doi:10.1208/s12249-021-01940-z,16,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,8,0,False,none,not_eligible
+C_291,C,C|doi:10.1208/s12249-021-01940-z,16,8,True,scored,8,7,True,first_order,minimum_early_cv_rmse
+C_292,C,C|doi:10.1208/s12249-021-01940-z,16,8,True,scored,8,7,True,weibull,minimum_early_cv_rmse
+C_293,C,C|doi:10.1016/j.jconrel.2017.02.026,9,8,False,flagged_early_measurement;decreasing_early_measurement,1,0,False,none,not_eligible
+C_294,C,C|doi:10.1016/j.ejpb.2020.02.001,15,8,True,scored,7,5,True,weibull,minimum_early_cv_rmse
+C_295,C,C|doi:10.1038/s41467-023-41946-8,12,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,4,0,False,none,not_eligible
+C_296,C,C|doi:10.1038/s41467-023-41946-8,11,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,3,0,False,none,not_eligible
+C_297,C,C|doi:10.1038/s41467-023-41946-8,11,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,3,0,False,none,not_eligible
+C_298,C,C|doi:10.1038/s41467-023-41946-8,10,8,False,Repeated time coordinates detected. Resolve their interpretation before fitting.;decreasing_early_measurement,2,0,False,none,not_eligible
+C_299,C,C|doi:10.1038/s41467-023-41946-8,9,8,True,early_eligible_no_scorable_future,1,1,False,sphere,minimum_early_cv_rmse
+C_3,C,C|doi:10.1007/978-1-60761-609-2_14,8,8,False,flagged_early_measurement,0,0,False,none,not_eligible
+C_30,C,C|doi:10.1016/j.jconrel.2020.09.032,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_300,C,C|doi:10.1038/s41467-023-41946-8,12,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,4,0,False,none,not_eligible
+C_301,C,C|doi:10.1038/s41467-023-41946-8,11,8,True,scored,3,3,True,weibull,minimum_early_cv_rmse
+C_302,C,C|doi:10.1038/s41467-023-41946-8,12,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,4,0,False,none,not_eligible
+C_303,C,C|doi:10.1038/s41467-023-41946-8,12,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,4,0,False,none,not_eligible
+C_304,C,C|doi:10.1038/s41467-023-41946-8,11,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,3,0,False,none,not_eligible
+C_305,C,C|doi:10.1038/s41467-023-41946-8,11,8,False,Negative times were detected; verify your time units and source.;Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,3,0,False,none,not_eligible
+C_306,C,C|doi:10.1038/s41467-023-41946-8,12,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,4,0,False,none,not_eligible
+C_308,C,C|doi:10.1016/j.ijpharm.2021.120711,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_309,C,C|doi:10.1016/j.ijpharm.2021.120711,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_31,C,C|doi:10.1016/j.jconrel.2020.09.032,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_310,C,C|doi:10.1016/j.ijpharm.2021.120711,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_311,C,C|doi:10.1016/j.ijpharm.2021.120711,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_312,C,C|doi:10.1016/j.ijpharm.2021.120711,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_313,C,C|doi:10.1016/j.ijpharm.2021.120711,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_314,C,C|doi:10.1208/s12249-022-02489-1,8,8,False,Negative times were detected; verify your time units and source.;Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,0,0,False,none,not_eligible
+C_315,C,C|doi:10.1208/s12249-022-02489-1,8,8,False,flagged_early_measurement,0,0,False,none,not_eligible
+C_316,C,C|doi:10.1208/s12249-022-02489-1,8,8,False,flagged_early_measurement,0,0,False,none,not_eligible
+C_317,C,C|doi:10.1208/s12249-022-02489-1,8,8,False,flagged_early_measurement,0,0,False,none,not_eligible
+C_32,C,C|doi:10.1016/j.jconrel.2020.09.032,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_33,C,C|doi:10.1016/j.jconrel.2020.09.032,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_34,C,C|doi:10.1016/j.jconrel.2020.09.032,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_35,C,C|doi:10.1016/j.jconrel.2020.09.032,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_36,C,C|doi:10.1016/j.jconrel.2020.09.032,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_37,C,C|doi:10.1016/j.jconrel.2020.09.032,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_38,C,C|doi:10.1016/j.jconrel.2020.09.032,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_39,C,C|doi:10.1016/j.jconrel.2020.09.032,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_4,C,C|doi:10.1007/978-1-60761-609-2_14,8,8,False,flagged_early_measurement;decreasing_early_measurement,0,0,False,none,not_eligible
+C_40,C,C|doi:10.1016/j.jconrel.2020.09.032,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_41,C,C|doi:10.1016/j.jconrel.2020.09.032,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_42,C,C|doi:10.1016/j.jconrel.2020.09.032,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_43,C,C|doi:10.1016/j.jconrel.2020.09.032,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_44,C,C|doi:10.1016/j.jconrel.2020.09.032,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_45,C,C|doi:10.1016/j.jddst.2022.103825,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_46,C,C|doi:10.1016/j.jddst.2022.103825,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_47,C,C|doi:10.1016/j.jddst.2022.103825,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_48,C,C|doi:10.1016/j.jddst.2022.103825,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_49,C,C|doi:10.1016/j.jddst.2022.103825,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_5,C,C|doi:10.1016/j.nano.2015.06.007,5,5,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_50,C,C|doi:10.1016/j.jddst.2022.103825,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_51,C,C|doi:10.1016/j.jddst.2022.103825,7,7,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_52,C,C|doi:10.1016/j.jddst.2022.103825,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_53,C,C|doi:10.1016/j.jddst.2022.103825,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_54,C,C|doi:10.1016/j.jddst.2021.102351,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_55,C,C|doi:10.1016/j.jddst.2023.104255,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_56,C,C|doi:10.1016/j.ijpharm.2020.119926,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_57,C,C|doi:10.1016/j.ijpharm.2020.119926,6,6,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_58,C,C|doi:10.1208/s12248-016-9958-2,25,8,False,insufficient_early_release_span;insufficient_early_transition_points,17,0,False,none,not_eligible
+C_59,C,C|doi:10.1208/s12248-016-9958-2,25,8,True,scored,17,16,True,weibull,minimum_early_cv_rmse
+C_6,C,C|doi:10.1016/j.nano.2015.06.007,5,5,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_60,C,C|doi:10.1208/s12248-016-9958-2,25,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,17,0,False,none,not_eligible
+C_61,C,C|doi:10.1208/s12248-016-9958-2,25,8,True,scored,17,14,True,weibull,minimum_early_cv_rmse
+C_62,C,C|doi:10.1208/s12248-016-9958-2,25,8,True,scored,17,3,True,weibull,minimum_early_cv_rmse
+C_68,C,C|doi:10.1208/s12248-016-9958-2,25,8,False,flagged_early_measurement;decreasing_early_measurement,17,0,False,none,not_eligible
+C_69,C,C|doi:10.1208/s12248-016-9958-2,25,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,17,0,False,none,not_eligible
+C_7,C,C|doi:10.1016/j.nano.2015.06.007,4,4,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_70,C,C|doi:10.1208/s12248-016-9958-2,25,8,False,flagged_early_measurement;decreasing_early_measurement,17,0,False,none,not_eligible
+C_71,C,C|doi:10.1208/s12248-016-9958-2,25,8,True,scored,17,14,True,first_order,minimum_early_cv_rmse
+C_72,C,C|doi:10.1208/s12248-016-9958-2,25,8,True,scored,17,13,True,weibull,minimum_early_cv_rmse
+C_73,C,C|doi:10.1208/s12248-016-9958-2,25,8,True,scored,17,11,True,weibull,minimum_early_cv_rmse
+C_74,C,C|doi:10.1208/s12248-016-9958-2,25,8,True,scored,17,9,True,weibull,minimum_early_cv_rmse
+C_75,C,C|doi:10.1208/s12248-016-9958-2,25,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,17,0,False,none,not_eligible
+C_76,C,C|doi:10.1208/s12248-016-9958-2,25,8,False,Negative times were detected; verify your time units and source.;Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,17,0,False,none,not_eligible
+C_77,C,C|doi:10.1208/s12248-016-9958-2,25,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,17,0,False,none,not_eligible
+C_78,C,C|doi:10.1208/s12248-016-9958-2,25,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,17,0,False,none,not_eligible
+C_79,C,C|doi:10.1016/j.ijpharm.2020.119566,8,8,False,Negative times were detected; verify your time units and source.;Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,0,0,False,none,not_eligible
+C_8,C,C|doi:10.1016/j.nano.2015.06.007,4,4,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_80,C,C|doi:10.1016/j.ijpharm.2020.119566,8,8,False,Negative times were detected; verify your time units and source.;Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,0,0,False,none,not_eligible
+C_81,C,C|doi:10.1016/j.ijpharm.2020.119566,8,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,0,0,False,none,not_eligible
+C_82,C,C|doi:10.1016/j.ijpharm.2020.119566,8,8,True,early_eligible_no_scorable_future,0,0,False,first_order,minimum_early_cv_rmse
+C_83,C,C|doi:10.1016/j.ijpharm.2020.119566,11,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,3,0,False,none,not_eligible
+C_84,C,C|doi:10.1016/j.ijpharm.2020.119566,11,8,False,Negative times were detected; verify your time units and source.;Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,3,0,False,none,not_eligible
+C_85,C,C|doi:10.1016/j.ijpharm.2020.119566,12,8,False,Negative times were detected; verify your time units and source.;Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,4,0,False,none,not_eligible
+C_86,C,C|doi:10.1016/j.ijpharm.2020.119566,8,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,0,0,False,none,not_eligible
+C_87,C,C|doi:10.1016/j.ijpharm.2020.119566,8,8,False,Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,0,0,False,none,not_eligible
+C_88,C,C|doi:10.1016/j.ijpharm.2020.119566,8,8,False,Negative times were detected; verify your time units and source.;Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,0,0,False,none,not_eligible
+C_89,C,C|doi:10.1016/j.ijpharm.2020.119566,11,8,True,scored,3,2,True,first_order,minimum_early_cv_rmse
+C_9,C,C|doi:10.1016/j.nano.2015.06.007,4,4,False,fewer_than_K_early_points,0,0,False,none,not_eligible
+C_90,C,C|doi:10.1016/j.ijpharm.2020.119566,11,8,False,Repeated time coordinates detected. Resolve their interpretation before fitting.;decreasing_early_measurement,3,0,False,none,not_eligible
+C_91,C,C|doi:10.1016/j.ijpharm.2020.119566,11,8,True,scored,3,2,True,first_order,minimum_early_cv_rmse
+C_92,C,C|doi:10.1016/j.ijpharm.2020.119566,11,8,True,scored,3,2,True,first_order,minimum_early_cv_rmse
+C_93,C,C|doi:10.1016/j.ijpharm.2020.119566,8,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,0,0,False,none,not_eligible
+C_94,C,C|doi:10.1016/j.ijpharm.2020.119566,8,8,False,flagged_early_measurement,0,0,False,none,not_eligible
+C_95,C,C|doi:10.1016/j.ijpharm.2020.119566,8,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,0,0,False,none,not_eligible
+C_96,C,C|doi:10.1016/j.ijpharm.2020.119566,8,8,False,Negative times were detected; verify your time units and source.;flagged_early_measurement;decreasing_early_measurement,0,0,False,none,not_eligible
+C_97,C,C|doi:10.1016/j.ijpharm.2020.119566,8,8,False,insufficient_early_release_span;insufficient_early_transition_points,0,0,False,none,not_eligible
+C_98,C,C|doi:10.1016/j.ijpharm.2020.119566,13,8,False,Negative times were detected; verify your time units and source.;Release must be a percentage between 0 and 100 (fractions are not auto-converted).;flagged_early_measurement;decreasing_early_measurement,5,0,False,none,not_eligible
+C_99,C,C|doi:10.1016/j.ijpharm.2020.119566,9,8,True,early_eligible_no_scorable_future,1,0,False,weibull,minimum_early_cv_rmse

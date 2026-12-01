@@ -1,0 +1,133 @@
+{
+  "title": "NanoRelease Simulator — Research Forecast Record",
+  "unit_time": "hours",
+  "unit_release": "percent of cumulative in-vitro release",
+  "model_families": [
+    "first_order",
+    "weibull",
+    "sphere"
+  ],
+  "primary_model": "weibull",
+  "threshold_pct": 50.0,
+  "horizon_h": 24.0,
+  "source_note": "Published-profile historical replay: A_22",
+  "early_observations": [
+    {
+      "time_h": 0.5,
+      "release_percent": 10.0
+    },
+    {
+      "time_h": 1.0,
+      "release_percent": 12.0
+    },
+    {
+      "time_h": 1.5,
+      "release_percent": 13.0
+    },
+    {
+      "time_h": 2.0,
+      "release_percent": 16.0
+    },
+    {
+      "time_h": 3.0,
+      "release_percent": 17.0
+    },
+    {
+      "time_h": 4.0,
+      "release_percent": 19.0
+    },
+    {
+      "time_h": 5.0,
+      "release_percent": 21.0
+    },
+    {
+      "time_h": 6.0,
+      "release_percent": 24.0
+    },
+    {
+      "time_h": 7.0,
+      "release_percent": 25.0
+    }
+  ],
+  "fitted_models": [
+    {
+      "model": "first_order",
+      "model_name": "First-order",
+      "status": "success",
+      "parameters": [
+        19.71933664854223
+      ],
+      "train_rmse_pp": 4.922532107654116,
+      "train_mae_pp": 4.291255178538144,
+      "train_r2": 0.01863144478913048,
+      "inner_cv_rmse_pp": 7.830686028330199,
+      "t20_h": 4.40024280931616,
+      "t50_h": 13.668402600449449,
+      "t80_h": 31.737048010215062
+    },
+    {
+      "model": "weibull",
+      "model_name": "Weibull",
+      "status": "success",
+      "parameters": [
+        156.39272555433308,
+        0.41063966257948875
+      ],
+      "train_rmse_pp": 0.7653659046298764,
+      "train_mae_pp": 0.7286474498519531,
+      "train_r2": 0.9762757087972187,
+      "inner_cv_rmse_pp": 2.1150265706438343,
+      "t20_h": 4.053897888248292,
+      "t50_h": 64.06055856112968,
+      "t80_h": 498.3274470111959
+    },
+    {
+      "model": "sphere",
+      "model_name": "Ideal spherical diffusion",
+      "status": "success",
+      "parameters": [
+        1033.3408756364101
+      ],
+      "train_rmse_pp": 1.3480935971733368,
+      "train_mae_pp": 1.1034400458134384,
+      "train_r2": 0.9263970679570402,
+      "inner_cv_rmse_pp": 0.8546572483287873,
+      "t20_h": 4.04282664613328,
+      "t50_h": 31.564972165791595,
+      "t80_h": 117.30386553268337
+    }
+  ],
+  "evidence_passport": {
+    "observed": {
+      "status": "right_censored",
+      "lower_h": 7.0,
+      "upper_h": null,
+      "sampled_exact": false,
+      "description": "Not reached by the last measured time (7 h)."
+    },
+    "estimated_threshold_h": 64.06055856112968,
+    "inner_cv_rmse_pp": 2.1150265706438343,
+    "heuristic": "Exploratory rule: ≥8 measurements; no decreasing steps; within-prefix RMSE ≤10 pp; model crossing within forecast horizon and ≤2× last observed time. Not calibrated or validated for new profiles.",
+    "decision": "outside_forecast_window",
+    "reason": "The selected model does not place the threshold within the requested future window."
+  },
+  "experimental_envelope": {
+    "observed_threshold_status": "right_censored",
+    "decision": "insufficient_evidence",
+    "threshold_window_h": [
+      20.736458350762913,
+      172.01251554043955
+    ],
+    "reason": "Envelope does not justify a threshold crossing within the requested future horizon.",
+    "historical_margin_pp": 14.649786883891608,
+    "label": "Illustrative historical-error envelope (NOT a confidence interval or guarantee)",
+    "model_t_h": 64.06055856112968
+  },
+  "limitations": [
+    "All three equations asymptote to 100% release under idealised assumptions.",
+    "Observed threshold brackets are sampling intervals, not confidence intervals.",
+    "The live Evidence Passport is an experimental heuristic, not a validated clinical decision method.",
+    "Historical residual margins are descriptive and not independent-study prediction guarantees.",
+    "This software is for mathematical education and research exploration only."
+  ]
+}

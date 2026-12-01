@@ -1,0 +1,65 @@
+{
+  "profiles_total": 372,
+  "prefix_eligible": 89,
+  "future_evaluable": 85,
+  "future_rows_excluded_for_scoring": 70,
+  "models": [
+    {
+      "model": "first_order",
+      "count": 85,
+      "mean_rmse_pp": 11.46373,
+      "median_rmse_pp": 9.62444,
+      "mean_mae_pp": 10.99239
+    },
+    {
+      "model": "sphere",
+      "count": 85,
+      "mean_rmse_pp": 11.84716,
+      "median_rmse_pp": 11.50789,
+      "mean_mae_pp": 11.46864
+    },
+    {
+      "model": "weibull",
+      "count": 85,
+      "mean_rmse_pp": 5.70823,
+      "median_rmse_pp": 4.52839,
+      "mean_mae_pp": 5.33795
+    }
+  ],
+  "group_calibration": [
+    {
+      "model": "first_order",
+      "groups": 42,
+      "complete_group_coverage": 0.8095238095238095,
+      "mean_full_width_pp": 61.03539459907432,
+      "median_margin_pp": 30.805406409080433
+    },
+    {
+      "model": "sphere",
+      "groups": 42,
+      "complete_group_coverage": 0.8095238095238095,
+      "mean_full_width_pp": 46.82902859111583,
+      "median_margin_pp": 23.422080596408577
+    },
+    {
+      "model": "weibull",
+      "groups": 42,
+      "complete_group_coverage": 0.8095238095238095,
+      "mean_full_width_pp": 28.982479654347614,
+      "median_margin_pp": 14.649786883891608
+    }
+  ],
+  "eligibility_reasons": {
+    "insufficient_future_rows": 189,
+    "scored": 85,
+    "prefix_quality_flags; prefix_nonmonotone": 31,
+    "Release must be a percentage between 0 and 100 (fractions are not auto-converted).; prefix_quality_flags; prefix_nonmonotone": 25,
+    "Negative times were detected; verify your time units and source.; prefix_quality_flags; prefix_nonmonotone": 16,
+    "Negative times were detected; verify your time units and source.; Release must be a percentage between 0 and 100 (fractions are not auto-converted).; prefix_quality_flags; prefix_nonmonotone": 12,
+    "insufficient_prefix_release_span; insufficient_prefix_transition_points": 5,
+    "prefix_eligible_but_unscorable_future_truth": 4,
+    "insufficient_prefix_release_span": 3,
+    "Repeated time coordinates detected. Resolve their interpretation before fitting.; prefix_nonmonotone": 2
+  },
+  "research_boundary": "Retrospective source-linked analysis; prefix-only eligibility; later source flags filtered only at scoring; provisional A/B source groups; no independent new-study validation."
+}

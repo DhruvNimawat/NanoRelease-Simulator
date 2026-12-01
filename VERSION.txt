@@ -1,0 +1,6 @@
+NanoRelease Simulator V3 | 2026-12-01
+Source code: complete educational/research prototype
+Mathematical tests: 51 passed
+Colab notebook: executed with nbclient; fast checks pass; ipywidgets requires Colab for interactive controls
+Streamlit: offline wiring checked, live browser testing pending
+Independent new-study validation: not established

@@ -1,0 +1,5 @@
+fraction_accepted,n_issued,rmse_pp,mae_pp,selection_signal
+0.25,22,4.674840306762889,4.142750964457722,within_prefix_cv_rmse_pp
+0.5,44,4.5524854274247,4.1102794575651265,within_prefix_cv_rmse_pp
+0.75,66,4.790038599944174,4.305130258598123,within_prefix_cv_rmse_pp
+1.0,89,5.96719617168054,5.442259576937459,within_prefix_cv_rmse_pp
