@@ -9,18 +9,23 @@
 
 The project does **not** propose a new kinetic law. It investigates how model fit, threshold observability, source-quality flags, and retrospective prediction errors can be communicated and audited together.
 
-## 2. Literature review — scope and research synthesis (10 marks)
+## 2. Literature review — verified comparison (10 marks)
 
-The underlying model families are:
-- **First-order:** one fitted time scale, eventual 100% release.
-- **Weibull:** fitted time scale and shape; more flexible curve family.
-- **Ideal spherical diffusion:** fitted effective time scale \(R^2/D_{eff}\); geometric and diffusivity quantities are *not* separately identifiable from this curve.
+The review is based on the accessible published papers listed below. **These papers are not a comprehensive systematic search**; document your search terms, screened articles, and inclusion criteria before claiming comprehensiveness.
 
-The source archive draws from literature-linked nanocarrier release datasets including Heredia et al. (2022), Pourtalebi Jahromi et al. (2020), and Yanes et al. (2025). See the on-screen *Methods & limitations* tab for source DOIs and original data attribution. Those publications supply data or relevant context, not proof that this software has externally validated accuracy.
+| Study (source) | Dataset / approach | What it established | Limit relative to NanoRelease's stated goal |
+| --- | --- | --- | --- |
+| **Pourtalebi Jahromi et al. (2020)**, [DOI 10.1016/j.heliyon.2020.e03451](https://doi.org/10.1016/j.heliyon.2020.e03451) | Compared established release equations and a quadratic polynomial over **60 PLGA release datasets**, using regression statistics, errors and AIC. | Their reported best overall fit was Weibull (reported mean AIC −36.37 for the studied data). | In-sample comparative model fitting is not the same as predeclared early-prefix later-time forecasting or evidence-qualified threshold issuance. |
+| **Heredia et al. (2022)**, [DOI 10.1371/journal.pone.0264825](https://doi.org/10.1371/journal.pone.0264825) | Compared empirical/semi-empirical equations and polynomials using **40 PLGA release sets collected from 20 articles** and bootstrap analysis where data were sparse. | The hyperbolic-tangent form performed best on many of the studied sets; no universally valid release equation was established. | A best historical fitting function cannot be presumed to provide well-calibrated, future threshold forecasts across unrelated studies. |
+| **Yanes et al. (2025)**, [DOI 10.1016/j.ijpx.2025.100393](https://doi.org/10.1016/j.ijpx.2025.100393) | Curated a source-linked liposome formulation / assay / release database: **271 distinct release profiles** reported in the paper. | Demonstrated the importance of consistent, reusable formulation and IVR metadata for data-driven modelling. | The NanoRelease import contains **272 Cohort C source IDs**, a discrepancy still requiring reconciliation; database curation alone does not validate a forecast method. |
+| **Owida et al. (2026)**, [DOI 10.1371/journal.pone.0354293](https://doi.org/10.1371/journal.pone.0354293) | Built an interpretable machine-learning workflow for classifying liposome-release patterns and analyzing associated descriptors. | Shows that explainable, data-driven liposome release analysis already exists. | Phenotype classification/feature interpretation is not identical to comparing three fitted early-prefix equations and auditing threshold evidence for each forecast. |
+| **Broader release-modelling literature** | First-order, Weibull, Higuchi, Korsmeyer–Peppas and diffusion models are already widely used. | Models have different assumptions and valid application regions; fit metrics alone are not reliable proof of later-time prediction. | NanoRelease therefore does not claim a novel physical law or that its three candidate models exhaust the literature. |
 
-**Critical synthesis:** Fitting the observed segment is a different question from forecasting later release. A low early RMSE or high early R² does not establish threshold timing accuracy, generalizability across studies, or calibrated prediction intervals. Parameter-perturbation shading is illustrative, not uncertainty coverage.
+**Choice of the three implemented models.** First-order provides a simple baseline, Weibull adds a flexible shape parameter, and ideal spherical diffusion provides a geometry-motivated comparison under strong assumptions. These families were chosen to test an interpretable *forecast-and-evidence workflow*, not because prior research showed them to be the universal best three. In the spherical model, the effective timescale \(R^2/D_{eff}\) can be estimated, but radius and effective diffusivity cannot be separately identified without extra evidence. None of the models accounts explicitly for every release mechanism.
 
-**Presentation requirement:** Literature coverage should be expanded with individually verified source methods and a comparative evidence table before claiming the review is comprehensive. This brief intentionally does not invent findings from unreviewed papers.
+**Synthesis and research gap.** The reviewed work supports descriptive fit comparison, careful source curation and data-driven interpretation. The PRJ question is narrower and testable: *does an early-only selected equation reproduce subsequently measured release, and does its fitted crossing agree with the observed threshold bracket when one exists?* The Evidence Passport makes an abstention or "observed already" outcome explicit rather than silently treating every crossing time as a credible future prediction.
+
+**Reading-list boundary:** The claims above summarize these individual sources; avoid asserting that no previous method has ever addressed abstention, study-level validation, or release uncertainty. Expand the review with independently verified articles, formal inclusion criteria, and comparisons to alternative model families before final submission.
 
 ## 3. Research gap (5 marks)
 
